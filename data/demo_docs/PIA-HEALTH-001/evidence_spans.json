@@ -1,0 +1,132 @@
+{
+  "system_purpose": [
+    {
+      "page": 1,
+      "quote": "Blue Button Application Programming Interface (BBAPI) on Fast Healthcare Interoperability Resources is a system that enables beneficiaries to connect their Medicare claims data to Third Party Applications (TPA)."
+    },
+    {
+      "page": 1,
+      "quote": "The BBAPI delivers the data in a structured format that allows easier and more accurate processing with less effort required by the beneficiary."
+    }
+  ],
+  "data_subjects": [
+    {
+      "page": 1,
+      "quote": "Indicate the categories of individuals about whom PII is collected, maintained or shared. Employees, Public Citizens, Business Partner/Contacts, Vendor/Suppliers/Contractors, Patients, Providers."
+    }
+  ],
+  "data_categories": [
+    {
+      "page": 1,
+      "quote": "The information in the BBAPI system includes the beneficiary name, address, birth date, gender, race and a randomly assigned beneficiary Identifier. It also includes an encrypted non-reversible hash of the Health Insurance Claim Number (HICN)."
+    },
+    {
+      "page": 1,
+      "quote": "Developers of TPAs register with BBAPI ... For those developers we store: Name, Email address, Organization (optional) and Mobile Phone (optional)."
+    }
+  ],
+  "data_sources": [
+    {
+      "page": 1,
+      "quote": "The information in the BBAPI is from CMS' National Claims History (NCH) that is a subset of the CMS Chronic Conditions Warehouse (CCW)."
+    },
+    {
+      "page": 1,
+      "quote": "Beneficiary authentication is handled by the MyMedicare.gov platform through a secure authentication API."
+    },
+    {
+      "page": 1,
+      "quote": "Developers of TPAs register with BBAPI in order to manage the security credentials and configuration information for the TPAs they want to connect to BBAPI."
+    }
+  ],
+  "sharing_present": [
+    {
+      "page": 1,
+      "quote": "The beneficiary information ... is made available via a secure API to the beneficiary only when a beneficiary has specifically authorized a TPA to access and present their information."
+    }
+  ],
+  "sharing_recipients": [
+    {
+      "page": 1,
+      "quote": "Each TPA has to be specifically authorized by the beneficiary and the details of the data accesses permitted ... validate each and every access made by a TPA to the BBAPI."
+    }
+  ],
+  "retention_present": [
+    {
+      "page": 2,
+      "quote": "Records are maintained in accordance with the National Archives Records Schedule DAA-0440-2015-000-0001. Records are retained up to 10 years unless longer retention is authorized."
+    }
+  ],
+  "retention_text": [
+    {
+      "page": 2,
+      "quote": "Records are maintained in accordance with the National Archives Records Schedule DAA-0440-2015-000-0001. Records are retained up to 10 years unless longer retention is authorized."
+    }
+  ],
+  "safeguards": [
+    {
+      "page": 2,
+      "quote": "The Front-end system exists within the CMS Cloud Services environment ... The Back-end Data storage environment ... access control to the Back-end API is limited to only the Front-end Platform using tightly controlled access certificates."
+    },
+    {
+      "page": 2,
+      "quote": "All data communication is handled over secure links using HTTPS/SSL encrypted channels."
+    },
+    {
+      "page": 2,
+      "quote": "Technical access control to records is provided by the system to prevent unauthorized users from viewing PII. Multi Factor Authentication is enabled as well to provide further security. Data in database is also encrypted."
+    },
+    {
+      "page": 1,
+      "quote": "It is only if they click on the authorize button that a unique authorization token is returned to the TPA ... If they don’t use the token, or the beneficiary revokes the token ... the TPA will be unable to retrieve any data for the beneficiary."
+    }
+  ],
+  "notice_consent_redress": [
+    {
+      "page": 1,
+      "quote": "After successfully authenticating ... they will be presented with an authorization screen. The beneficiary has the option to authorize or decline."
+    },
+    {
+      "page": 1,
+      "quote": "The beneficiary revokes access by contacting the BBAPI developer help desk that would use the administrative function to revoke their authorization."
+    },
+    {
+      "page": 1,
+      "quote": "The 1-800 Medicare Call Center will have scripts to enable agents to assist a beneficiary with a concern about an application they have connected to their data."
+    }
+  ],
+  "legal_authority": [
+    {
+      "page": 1,
+      "quote": "Identify legal authorities governing information use and disclosure specific to the system and program. Section 1874(a) and 1875 of the Social Security Administration and 5 USC 301."
+    },
+    {
+      "page": 1,
+      "quote": "Identify the number and title of the Privacy Act System of Records Notice (SORN) ... PECOS 09-70-0532, EDB 09-70-0502, NPS 09-70-008, NCH 09-70-0558."
+    }
+  ],
+  "stated_mitigations": [
+    {
+      "page": 1,
+      "quote": "Access granted by a Beneficiary to a Third-Party Application only grants access to the data belonging to that specific Beneficiary."
+    },
+    {
+      "page": 1,
+      "quote": "Roles are created using both the least privilege and need to know principles, so that no user has more access than they need."
+    },
+    {
+      "page": 2,
+      "quote": "In addition to this logs are captured in Splunk and other CMS-approved monitoring tools to be able to monitor access and detect anomalies."
+    }
+  ],
+  "residual_concerns": [
+    {
+      "page": 1,
+      "quote": "These TPAs are outside of the CMS security boundary and therefore do not require a third party website application privacy impact assessment by CMS."
+    },
+    {
+      "page": 1,
+      "quote": "These TPAs are typically acquired by a Medicare beneficiary from an external app store where their implementation is governed by the terms of those app stores."
+    }
+  ]
+}

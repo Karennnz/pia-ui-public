@@ -1,0 +1,61 @@
+{
+  "system_name": "Consumer Response System (CRS)",
+  "system_purpose": "Manage the collection and response to consumer complaints.",
+  "data_subjects": [
+    "consumers submitting complaints or inquiries",
+    "portal users from companies",
+    "portal users from government agencies",
+    "portal users from Congressional offices"
+  ],
+  "internal_actors": [],
+  "external_actors": [
+    "companies through the Company Portal",
+    "federal/state/local government agencies through the Government Portal",
+    "Congressional offices",
+    "the public in de-identified form via the Consumer Complaint Database"
+  ],
+  "data_categories": [
+    "name",
+    "contact information",
+    "account credentials",
+    "complaint narrative",
+    "supporting documentation",
+    "account or loan number",
+    "demographic information such as age or race"
+  ],
+  "sensitive_data_present": "yes",
+  "data_sources": [],
+  "sharing_present": "yes",
+  "sharing_recipients": [
+    "companies through the Company Portal",
+    "federal/state/local government agencies through the Government Portal",
+    "Congressional offices",
+    "the public in de-identified form via the Consumer Complaint Database"
+  ],
+  "retention_present": "yes",
+  "retention_text": "Records Schedule Submitted to National Archives and Records Administration ...",
+  "safeguards": [
+    "Restrict system access to authorized users and limit access by role.",
+    "Restrict bulk downloads and require agreements/attestations for external government users.",
+    "Only publish complaint narratives publicly with explicit consumer consent and after removing PII."
+  ],
+  "notice_consent_redress": [],
+  "legal_authority": [
+    "Dodd-Frank Act authorities including 12 U.S.C. §§ 5491, 5492, 5493(b)(3), 5511, 5534",
+    "CFPB.005 Consumer Response System SORN"
+  ],
+  "governance_roles": [],
+  "stated_privacy_risks": [
+    "Security",
+    "Awareness and Training",
+    "Accountability and Auditing",
+    "Data Minimization",
+    "Limits on Uses and Sharing of Information"
+  ],
+  "stated_mitigations": [
+    "Restrict system access to authorized users and limit access by role.",
+    "Restrict bulk downloads and require agreements/attestations for external government users.",
+    "Only publish complaint narratives publicly with explicit consumer consent and after removing PII."
+  ],
+  "residual_concerns": []
+}

@@ -1,0 +1,13 @@
+{
+  "doc_id": "PIA-PILOT-001",
+  "title": "Social Media PIA",
+  "institution": "CFPB",
+  "repository_url": "https://www.consumerfinance.gov/privacy/privacy-impact-assessments/",
+  "document_url": "https://files.consumerfinance.gov/f/documents/20161028_Social_Media_PIA_Update_Approved.pdf",
+  "system_name": "CFPB Use of Social Media",
+  "annotation_status": "pilot_v0_grounded",
+  "hero_role": "intro",
+  "use_for_privacy_map": true,
+  "use_for_hidden_risk": true,
+  "is_limitation_case": false
+}

@@ -1,0 +1,121 @@
+{
+  "nodes": [
+    {
+      "id": "system",
+      "label": "Benefits Financial Management System (BFMS)",
+      "type": "system"
+    },
+    {
+      "id": "subject_1",
+      "label": "retirement beneficiaries",
+      "type": "subject"
+    },
+    {
+      "id": "subject_2",
+      "label": "annuitants",
+      "type": "subject"
+    },
+    {
+      "id": "subject_3",
+      "label": "survivors",
+      "type": "subject"
+    },
+    {
+      "id": "data_1",
+      "label": "full name",
+      "type": "data"
+    },
+    {
+      "id": "data_2",
+      "label": "phone number",
+      "type": "data"
+    },
+    {
+      "id": "data_3",
+      "label": "email address",
+      "type": "data"
+    },
+    {
+      "id": "data_4",
+      "label": "Social Security number",
+      "type": "data"
+    },
+    {
+      "id": "recipient_1",
+      "label": "Treasury's Financial Management System Web Application Infrastructure (FMS TWAI)",
+      "type": "recipient"
+    },
+    {
+      "id": "recipient_2",
+      "label": "Treasury for benefit payment processing",
+      "type": "recipient"
+    },
+    {
+      "id": "safeguard_1",
+      "label": "Establish policies to avoid unnecessary PII collection and redact PII if collect",
+      "type": "safeguard"
+    },
+    {
+      "id": "safeguard_2",
+      "label": "Implement strict access procedures and role-based limitation of access.",
+      "type": "safeguard"
+    }
+  ],
+  "edges": [
+    {
+      "source": "subject_1",
+      "target": "system",
+      "label": "provides data to"
+    },
+    {
+      "source": "subject_2",
+      "target": "system",
+      "label": "provides data to"
+    },
+    {
+      "source": "subject_3",
+      "target": "system",
+      "label": "provides data to"
+    },
+    {
+      "source": "system",
+      "target": "data_1",
+      "label": "processes"
+    },
+    {
+      "source": "system",
+      "target": "data_2",
+      "label": "processes"
+    },
+    {
+      "source": "system",
+      "target": "data_3",
+      "label": "processes"
+    },
+    {
+      "source": "system",
+      "target": "data_4",
+      "label": "processes"
+    },
+    {
+      "source": "system",
+      "target": "recipient_1",
+      "label": "shares with"
+    },
+    {
+      "source": "system",
+      "target": "recipient_2",
+      "label": "shares with"
+    },
+    {
+      "source": "system",
+      "target": "safeguard_1",
+      "label": "controlled by"
+    },
+    {
+      "source": "system",
+      "target": "safeguard_2",
+      "label": "controlled by"
+    }
+  ]
+}

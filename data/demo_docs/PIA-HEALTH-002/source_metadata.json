@@ -1,0 +1,13 @@
+{
+  "doc_id": "PIA-HEALTH-002",
+  "title": "Third Party Websites and Applications Privacy Impact Assessment - Facebook Ads",
+  "institution": "CMS / HHS",
+  "repository_url": "https://www.hhs.gov/pia/index.html",
+  "document_url": "https://www.hhs.gov/pia/third-party-websites-and-applications-pia-facebook-ads.html",
+  "system_name": "CMS Facebook Ads TPWA",
+  "annotation_status": "hand_curated_healthcare_risk_v1",
+  "hero_role": "healthcare-risk",
+  "use_for_privacy_map": true,
+  "use_for_hidden_risk": false,
+  "is_limitation_case": false
+}

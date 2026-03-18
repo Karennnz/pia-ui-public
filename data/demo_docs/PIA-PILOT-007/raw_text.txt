@@ -1,0 +1,513 @@
+
+
+===== PAGE 1 =====
+OPM Form 5003 
+Privacy Impact Assessment for 
+Benefits Financial Management 
+System (BFMS)
+March 2, 2026 
+Contact Point
+Minh Le  
+Office of the Chief Financial Officer (OCFO) 
+Reviewing Official 
+Becky Ronayne 
+Senior Agency Official for Privacy
+
+
+===== PAGE 2 =====
+Privacy Impact Assessment
+Benefits Financial Management Systems (BFMS)
+Page 1
+OPM Form 5003
+Abstract
+The Benefits Financial Management System (BFMS) is a group of eight
+applications that Office of Personnel Management’s (OPM) Office of the Chief 
+Financial Officer (OCFO) use to manage and administer financial 
+transactions. As a collective group of applications, BFMS supports the 
+creation of financial reports and financial statements for internal 
+reconciliation activities, provides the data to support the forecasting of 
+health benefit programs, and tracks receipts and payments of Federal 
+employees and annuitants in the federal employees health benefits program. 
+This Privacy Impact Assessment is being conducted because five applications
+collect, maintain, and use personally identifiable information.
+Overview
+The Office of the Chief Financial Officer (OCFO) uses the Benefits Financial 
+Management System (BFMS) to manage and administer the Office of 
+Personnel Management’s (OPM) financial responsibilities and accounting for 
+the Federal Employees’ Group Life Insurance (FEGLI) Program, Civil Service 
+Retirement System (CSRS), Federal Employees Retirement System (FERS), 
+Federal Employees Health Benefits (FEHB) Program, Retired Federal 
+Employees Health Benefits (RFEHB) Program, and the US Postal Service 
+Health Benefits (PSHB) Program.  
+The eight applications that make up BFMS are:
+1. Automated Voucher Control Log (AVCL): Retirement Services (RS) and 
+the OCFO Financial Services, Trust Funds – Financial use AVCL to (a) 
+manually prepare new benefit payment vouchers to send to the U.S. 
+Department of the Treasury (Treasury), (b) track and control the 
+sending of those vouchers to Treasury, (c) confirm the voucher was 
+received and processed by Treasury, and (d) search for vouchers that 
+were previously created to update, cancel, or review their activity. 
+
+===== PAGE 3 =====
+Privacy Impact Assessment
+Benefits Financial Management Systems (BFMS)
+Page 2
+OPM Form 5003
+Payment vouchers are records of individual payments to beneficiaries 
+sent to Treasury to instruct Treasury to pay those beneficiaries.
+2. Financial Management Collection Deposit 2812 (FMCD 2812)
+Application: All agencies, cross-services, retirement payroll offices, and 
+non-Federal organizations with employees entitled to receive FEHB, 
+PSHB, RFEHB, FEGLI, CSRS, and/or FERS submit the Standard Form 
+2812 (SF-2812) Report of Withholdings and Contributions for Health 
+Benefits, Life Insurance and Retirement, to report employee and 
+government withholdings and contributions data to OPM. The FMCD 
+2812 Application is a tool that maintains this data and includes total 
+number of enrollees, withholdings, and employee contributions for 
+each payroll office.
+3. Bureau of Retirement Head Count (BRHC): BHRC is used to develop 
+the Semiannual Headcount report which contains the total number of 
+individuals enrolled in the FEHB Program, PSHB Program, FEGLI 
+Program, CSRS, and FERS and the total cost of providing those 
+benefits to those individuals. The information in the report comes from
+the FMCD 2812 Application and is used by Healthcare & Insurance (HI)
+actuaries to help forecast future contributions and for other statistical 
+purposes.
+4. Payroll Office Master File (POMF): POMF maintains a list of agency 
+payroll and health benefit reporting offices that contribute to the FEHB 
+Program, FEGLI Program, CSRS, and/or FERS. POMF also contains 
+contact information for key staff who work in those offices. OCFO and 
+HI use the information to track the offices, find points of contact to 
+adjudicate claims and reconcile issues, and create address labels to 
+mail items to the offices.
+5. Non-Periodic Payment Application (NPPA): Retirement beneficiaries, 
+annuitants, and survivors generally receive their benefits monthly 
+through another system. However, OPM RS sporadically needs to pay 
+someone a one-time lump-sum of money or recoup money from 
+
+===== PAGE 4 =====
+Privacy Impact Assessment
+Benefits Financial Management Systems (BFMS)
+Page 3
+OPM Form 5003
+someone who was overpaid (called a ‘refund’). RS uses NPPA to track 
+those payments and refunds and create the associated tax forms. For 
+example, RS will use NPPA if someone claims they did not receive a 
+payment, to mark a payment as cancelled if returned by Treasury, to 
+find a tax form if someone claims they did not receive one, or to 
+respond if the Internal Revenue Service (IRS) asks whether someone 
+received a payment (estate executors sporadically forget to report the 
+payment or file the estate's tax return).
+6. United States Postal Service Application (USPSA): USPSA creates 
+billing data for the US Postal Service (USPS) to identify the 
+government share of the cost for life insurance and health benefits to 
+be collected into the Trust Funds. USPSA is a utility that collects 
+information from the Postal Service, Dept. of Labor, and OPM’s Annuity 
+Roll Processing System (ARPS) and performs the necessary 
+calculations. USPS employees can enroll in the FEGLI Program while 
+USPS employees, annuitant, and annuitant survivors can enroll in the 
+PSHB Program. When they enroll, USPS may pay part of their 
+enrollment costs and USPSA calculates that cost. Each month, OCFO 
+uses USPSA to send USPS both (a) a bill showing what USPS must pay 
+contributions and (b) a list of the enrollees and the benefits they are 
+receiving.
+7. Voluntary Contributions (VC). Employees in CSRS can choose to 
+deposit additional money into their CSRS account to increase their 
+future retirement benefit and VC tracks those contributions. VC can 
+also create reports about those contributions and track refunds when 
+people are double-paid or other payment errors occur. 
+8. Escheatment Application (EA): When an annuitant dies, and MetLife 
+cannot identify the beneficiary, the life insurance funds are paid to 
+OPM. OPM records the payment details in EA for tracking purposes. 
+These transactions are processed every few days in batches of 5 - 20, 
+roughly 400 - 600 per year. Once the beneficiary is identified, MetLife 
+
+===== PAGE 5 =====
+Privacy Impact Assessment
+Benefits Financial Management Systems (BFMS)
+Page 4
+OPM Form 5003
+informs OPM, OPM gives the life insurance funds back to MetLife, and 
+MetLife pays the beneficiary.
+The NPPA, POMF, USPSA, AVCL, and EA all contain PII to accomplish their 
+goals.
+Section 1.0. Authorities and Other Requirements
+1.1. What specific legal authorities and/or agreements permit and 
+define the collection of information by the project in question?
+Several statutes and other authorities support the collection of the 
+information contained in BFMS. These include:
+31 U.S.C. Subtitle II (The Budget Process), which defines the budget 
+process and describes the method for establishing and accounting for 
+an agency’s Federal budget,
+31 U.S.C. Subtitle III (Financial Management), which describes the 
+Federal financial management requirements and responsibilities to 
+record accounting activities related to debt, deposits, collections, 
+payments, and claims and to ensure effective control over, and 
+accountability for, assets for which the agency is responsible,
+The Chief Financial Officers Act of 1990 (Public Law 101-576), and
+the Federal Financial Management Improvement Act (FFMIA) of 1996
+(Public Law 104-208, Title VIII—Federal Financial Management 
+Improvement).
+It also includes guidance issued by the Office of Management and Budget
+(OMB) including OMB Circular A-123, Management's Responsibility for 
+Enterprise Risk Management and Internal Control, and OMB Memorandum 
+16-11, Improving Administrative Functions Through Shared Services.
+1.2. What Privacy Act System of Records Notice(s) (SORN(s)) apply 
+to the information?
+The relevant SORN is OPM/Internal—23, Financial Management Records.
+
+===== PAGE 6 =====
+Privacy Impact Assessment
+Benefits Financial Management Systems (BFMS)
+Page 5
+OPM Form 5003
+1.3. Has a system security plan been completed for the information 
+system(s) supporting the project?
+Yes, a system security plan for BFMS has been completed.   
+1.4. Does a records retention schedule approved by the National 
+Archives and Records Administration (NARA) exist?
+Yes.  The retention schedule applicable to the records in BFMS is General 
+Records Schedule (GRS) 1.1Financial Management and Reporting Records, 
+Item 010.
+1.5. If the information is covered by the Paperwork Reduction Act 
+(PRA), provide the OMB Control number and the agency number for 
+the collection.  If there are multiple forms, include a list in an 
+appendix.
+Information contained in BFMS is not subject to the requirements of the PRA 
+as BFMS collects information from Federal agency financial management 
+applications and from employees who are not subject to the PRA.  
+Section 2.0. Characterization of the Information
+2.1. Identify the information the project collects, uses, disseminates, 
+or maintains.
+BFMS collects, uses, disseminates, or maintains, the following PII within five 
+of the eight applications. The other three applications do not contain PII.
+1. POMF: This application collects payroll office point-of-contact 
+information for key staff who work in those offices. The PII includes 
+full name, phone number, and email address.
+2. NPPA: This application collects PII about the retirement beneficiaries, 
+annuitants, and survivors who received a one-time lump-sum of 
+money from RS or paid a refund back to RS. The PII about each 
+recipient or payor is their full name, Social Security number (SSN), 
+mailing address, and date of birth.
+
+===== PAGE 7 =====
+Privacy Impact Assessment
+Benefits Financial Management Systems (BFMS)
+Page 6
+OPM Form 5003
+3. USPSA: This application collects PII about the USPS employees, 
+annuitants, and survivors who are enrolled in, or receiving a benefit 
+from, the PSHB Program or FEGLI Program. The PII about each 
+enrollee or beneficiary is their full name, SSN, date of birth and claim 
+number.
+4. VC: This application collects PII about the federal employees and 
+annuitants who chose to deposit additional money into their CSRS 
+account to increase their future retirement benefit.  The PII about each 
+employee and annuitant is their individual’s full name, SSN), account 
+number, mailing address, date of birth, email address, and phone 
+number.
+5. EA: This application contains PII about individuals who enrolled in 
+FEGLI, passed away, and MetLife cannot identify the beneficiary. The 
+PII about each decedent is their full name, claim number, date of 
+birth, date of death, and amount received.
+2.2. What are the sources of the information and how is the 
+information collected for the project?
+Regarding the 5 applications that collect PII:
+1. POMF: This PII comes from the staff who work for agency payroll and 
+health benefit reporting offices.
+2. NPPA: This PII comes from RS’s Refund and Lump Sum Systems, 
+which pulls the information from the Annuity Roll Processing System 
+(ARPS).
+3. USPSA: This PII comes from RS’s Annuity Roll monthly snapshot files, 
+which are stored in ARPS.
+4. VC: This PII comes from Standard Form 2804, Application To Make 
+Voluntary Contributions, which are then manually entered into the 
+system.
+
+===== PAGE 8 =====
+Privacy Impact Assessment
+Benefits Financial Management Systems (BFMS)
+Page 7
+OPM Form 5003
+5. EA: This PII comes from MetLife when a FEGLI beneficiary cannot be 
+identified.
+2.3. Does the project use information from commercial sources or 
+publicly available data?  If so, explain why and how this information 
+is used.
+No; none of the information in BFMS comes directly from a commercial or 
+publicly available source.
+2.4. Discuss how accuracy of the data is ensured.
+The PII maintained in BFMS is primarily received from other external 
+systems. These source systems generally gather PII directly from agencies, 
+vendors, and other commercial providers to provide benefits to enrollees and 
+therefore should be accurate. Moreover, the automated system interfaces 
+increase data accuracy by minimizing data entry errors
+Before uploading to BFMS, the source data is also automatically evaluated 
+for errors (e.g., file format, duplicate records, incorrect financial data), and if 
+errors are found, BFMS will not accept the record(s) and will generate an 
+error log that must be reviewed and reconciled by a user in consultation with 
+the source system or provider. Once reconciled, the record is re-submitted 
+to BFMS as part of the next automated transmission. 
+Supervisory verification is put in place for all manual postings and payment 
+transactions; one individual enters the data and a separate individual 
+approves the activity.
+2.5. Privacy Impact Analysis: Related to Characterization of the 
+Information
+Privacy Risk: There is a risk that PII will be unnecessarily collected and 
+maintained in BFMS.
+Mitigation: BFMS has mitigated this risk by establishing effective policies to 
+avoid unnecessary collection of PII and to redact PII if it is collected 
+
+===== PAGE 9 =====
+Privacy Impact Assessment
+Benefits Financial Management Systems (BFMS)
+Page 8
+OPM Form 5003
+inadvertently. In addition, the SSN and bank account number is masked and 
+transmitted via secure VPN connections so that its exposure is limited.  
+Section 3.0. Uses of the Information
+3.1. Describe how and why the project uses the information.
+The BFMS uses the PII, depending upon the application, as follows:
+1. POMF: OCFO and HI use the PII in POMF to track agency payroll and 
+health benefit reporting offices that contribute to the FEHB Program,
+PSHB Program, FEGLI Program, CSRS, and FERS.  OCFO and HI also 
+use POMF to find office points of contact to adjudicate claims, reconcile 
+issues, and create address labels to mail items to the offices.
+2. NPPA: RS use the PII in NPPA to track one-off lump-sum payments 
+and refunds and create the associated tax forms. For example, it will 
+be used if a payee claims they did not receive a payment, to mark a 
+payment as cancelled if returned by Treasury, to find a tax form if a 
+payee claims they did not receive one, or to respond if the IRS asks 
+whether someone received a payment.
+3. USPSA: OCFO uses the PII in USPSA to calculate the government 
+amount USPS is required to contribute because its employees, 
+annuitant, and annuitant survivors are enrolled in FEHB and/or FEGLI. 
+OCFO also sends PII about each enrollee to USPS so they can verify 
+the bill from OCFO is correct.
+4. VC: OCFO uses the PII in VC to track which CSRS employees deposited 
+additional money into their retirement account to increase their future 
+retirement benefit and when those benefits should be paid.
+5. EA: OCFO uses the PII in EA to track when MetLife is unable to identify 
+a beneficiary, the amount that individual is owed, and when the 
+beneficiary is finally identified and should be paid.
+
+===== PAGE 10 =====
+Privacy Impact Assessment
+Benefits Financial Management Systems (BFMS)
+Page 9
+OPM Form 5003
+3.2. Does the project use technology to conduct electronic searches, 
+queries, or analyses in an electronic database to discover or locate a 
+predictive pattern or an anomaly? If so, state how OPM plans to use 
+such results.
+Data in BFMS is not used to conduct electronic searches, queries or analyses 
+to discover or locate a predictive pattern or anomaly.
+3.3. Are there other programs or offices with assigned roles and 
+responsibilities within the system?
+Two of the systems that maintain PII are accessed by staff within OPM but 
+outside of OCFO: 
+POMF: HI has access to the PII in POMF for the same reasons as 
+OCFO. 
+NPPA: RS operates NPPA and is responsible for assigning roles and 
+responsibilities to individuals within the application.
+3.4. Privacy Impact Analysis: Related to the Uses of Information
+Privacy Risk: There is a risk that an unauthorized user will access the 
+system or that an authorized user will access the system for an unauthorized 
+purpose.
+Mitigation: This risk is mitigated by implementing strict procedures for 
+individuals to obtain access and limiting that access consistent with their 
+roles.
+Section 4.0. Notice
+4.1. How does the project provide individuals notice prior to the 
+collection of information? If notice is not provided, explain why not.
+Individuals do not have direct access to the system and therefore the 
+system itself does not provide any notice to the individuals whose 
+information it contains.  Individuals do receive information about BFMS via 
+publication of this PIA and receive notice concerning how their information 
+
+===== PAGE 11 =====
+Privacy Impact Assessment
+Benefits Financial Management Systems (BFMS)
+Page 10
+OPM Form 5003
+will be used via Privacy Act statements on any forms they are required to 
+complete and via the SORNs identified in Section 1.2.
+4.2. What opportunities are available for individuals to consent to 
+uses, decline to provide information, or opt out of the project?
+Individuals do not have direct access to the system and therefore the 
+system itself does not provide any notice to the individuals whose 
+information it contains. There is no opportunity for individuals to consent to 
+having information included in the system.
+4.3. Privacy Impact Analysis: Related to Notice
+Privacy Risk: There is a risk that individuals will not know that their 
+information is being collected, used, and maintained in BFMS.
+Mitigation: This risk is mitigated through publication of this PIA and, while 
+not directly referencing BFMS, through the Privacy Act statements on 
+relevant forms that explain why information is being collected and how it will 
+be used, as well as through publication of applicable SORNs.
+Section 5.0. Data Retention by the Project
+5.1. Explain how long and for what reason the information is 
+retained.
+The records in BFMS are maintained according to the retention schedule 
+identified in Section 1.4, which requires records to be destroyed six years 
+after final payment or cancellation, or retained longer if required for business 
+use.
+5.2. Privacy Impact Analysis: Related to Retention
+Privacy Risk: There is a risk that the information in BFMS will be retained 
+for longer than is necessary to achieve the business purpose for which it was 
+collected.  
+Mitigation: This risk is mitigated by adhering to the applicable records 
+schedule, which addresses the business need to retain the information.  
+
+===== PAGE 12 =====
+Privacy Impact Assessment
+Benefits Financial Management Systems (BFMS)
+Page 11
+OPM Form 5003
+Section 6.0. Information Sharing
+6.1. Is information shared outside of OPM as part of the normal 
+agency operations?  If so, identify the organization(s) and how the 
+information is accessed and how it is to be used.
+Financial information in BFMS is shared with Treasury’s Financial 
+Management System Web Application Infrastructure (FMS TWAI). The 
+purpose of this connection is to reduce government operating costs, provide
+greater functionality, and improve efficiency in financial management.
+PII from the following systems are shared with external parties to conduct 
+operational activities and for reconciliation purposes: 
+NPPA and VC may share individual information with the Department of 
+Labor so that OPM can receive workers’ compensation data, to include 
+case management, medical payment, compensation payment, and 
+chargeback related information at regular intervals.
+USPSA sends USPS both (a) a bill showing what USPS must pay 
+contributions and (b) a list of the enrollees and the benefits they are 
+receiving. This is done so USPS can verify the list of enrollees and the 
+benefits they are receiving is accurate.
+EA may send individual beneficiary information back to MetLife for 
+reconciliation purposes and as part of returning the life insurance 
+benefit payment.
+6.2. Describe how the external sharing noted in 6.1 is compatible 
+with the SORN noted in 1.2.
+The sharing described above is compatible with the original purpose for 
+which the information was collected, namely, to perform financial 
+management functions to support OPM business operations. For example, 
+OPM/Internal-23 Routine Use (j) is: To the United States Department of the 
+Treasury to verify eligibility for payment and to effect disbursement of 
+authorized payments.
+
+===== PAGE 13 =====
+Privacy Impact Assessment
+Benefits Financial Management Systems (BFMS)
+Page 12
+OPM Form 5003
+6.3. Does the project place limitations on re-dissemination?
+Yes, re-dissemination of BFMS information is subject to the terms stated and 
+signed contracts and interagency agreements.
+6.4. Describe how the project maintains a record of any disclosures 
+outside of OPM.
+Records of information disclosed outside OPM to another system are 
+maintained through interface logs. For example, OPM uses the payment 
+schedule dates from when batch payment files are transmitted to Treasury 
+to track disclosures of BFMS data outside of OPM. By recording the payment 
+schedule date from the batch file, BFMS records the disclosure of the 
+associated records and data.
+When sharing information not through a data exchange interface, the 
+information is encrypted and transmitted via secured email mechanism. 
+6.5. Privacy Impact Analysis: Related to Information Sharing
+Privacy Risk: There is a risk that information will be disclosed outside of 
+OPM for a purpose that is not consistent with the purpose for which it was 
+originally collected.
+Mitigation: This risk is mitigated through the use of appropriate security 
+protocols so that information is accessible only by the intended recipient and 
+by disclosing information consistent with the purpose for which it was 
+originally collected.
+Privacy Risk: There is a risk that information properly shared outside of 
+OPM will be further disseminated for a purpose that is not consistent with 
+the original purpose for sharing nor with the original purpose for which it 
+was collected.
+Mitigation: This risk is mitigated by ensuring that the sharing is subject to 
+written agreements that define the purposes for which the information is 
+shared, prohibits additional uses, and appropriately limits any onward 
+sharing with third parties.
+
+===== PAGE 14 =====
+Privacy Impact Assessment
+Benefits Financial Management Systems (BFMS)
+Page 13
+OPM Form 5003
+Section 7.0. Redress
+7.1. What are the procedures that allow individuals to access their 
+information?
+Individuals do not have direct access to BFMS. However, they may request 
+access to records about themselves by following the procedures outlined in 
+the applicable SORN identified in Section 1.2.
+7.2. What procedures are in place to allow the subject individual to 
+correct inaccurate or erroneous information?
+Individuals who access their records may request correction of any 
+inaccurate or erroneous information by submitting a request to correct the 
+data via the procedures outlined in the applicable SORN identified in Section 
+1.2.
+7.3. How does the project notify individuals about the procedures for 
+correcting their information?
+The procedures for submitting a request to correct information are outlined 
+in the OPM/Internal 23 Financial Management Records System of Records.
+7.4. Privacy Impact Analysis: Related to Redress
+Privacy Risk: There is a risk that individuals will not be able to access their 
+information and request appropriate amendment to inaccurate or incomplete 
+information.
+Mitigation: This risk is mitigated by providing individuals with an 
+appropriate opportunity to request access to and amendment of their 
+records as outlined in applicable SORNs.  
+
+===== PAGE 15 =====
+Privacy Impact Assessment
+Benefits Financial Management Systems (BFMS)
+Page 14
+OPM Form 5003
+Section 8.0. Auditing and Accountability
+8.1. How does the project ensure that the information is used in 
+accordance with stated practices in the PIA?
+Only users who have a need to access the system, as determined by their 
+supervisor and the system security office are granted access.  In addition,
+audit logs are kept which track access to and disclosures from the system.
+8.2. Describe what privacy training is provided to users either 
+generally or specifically relevant to the project.
+All OPM personnel are required to take IT Security and Privacy awareness 
+training annually.
+8.3. What procedures are in place to determine which users may 
+access the information and how does the project determine who has 
+access?
+A Federal supervisor or the security officer assigned to the system must 
+approve any user’s access via the OPM IT Access Request form.  In addition, 
+all users must have a background investigation and complete annual training 
+before being granted access. 
+Each user account is assigned specific roles with a defined set of privileges. 
+BFMS system administrators can elect to assign all the privileges for a given 
+role or can select only certain privileges to assign. Access is limited to OPM 
+employees who have a need to access the system based on their roles in 
+support of financial administration and management operations at OPM. To 
+gain access to BFMS, users must complete the system-specific user training 
+and submit a request for system access to the authorized point of contact in 
+their program office. The roles and privileges assigned to a particular user 
+are predetermined depending on the user’s function.
+
+===== PAGE 16 =====
+Privacy Impact Assessment
+Benefits Financial Management Systems (BFMS)
+Page 15
+OPM Form 5003
+8.4. How does the project review and approve information sharing 
+agreements, MOUs, new uses of the information, new access to the 
+system by organizations within OPM and outside?
+The BFMS ISSO reviews and updates the ISAs every three years. In some 
+instances, the partner agencies require OPM/CIO to conduct an annual 
+review of the ISAs & MOUs. After ISSO review and updates the ISA 
+document then it is forwarded to OPM CISO for signature. The system 
+owner, ISSOs, Technical POC, and CISOs from each organization reviews the 
+ISAs before it is finalized.
+Responsible Officials
+Minh Le
+Acting Associate Chief Financial Officer
+Approval Signature
+_______________________ 
+Becky Ronayne
+Senior Agency Official for Privacy 

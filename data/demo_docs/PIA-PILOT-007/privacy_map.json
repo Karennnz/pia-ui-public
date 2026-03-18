@@ -1,0 +1,60 @@
+{
+  "system_name": "Benefits Financial Management System (BFMS)",
+  "system_purpose": "Manage and administer OPM's financial responsibilities and accounting for multiple federal benefits programs and support related reporting, forecasting, and payment tracking.",
+  "data_subjects": [
+    "retirement beneficiaries",
+    "annuitants",
+    "survivors",
+    "federal employees",
+    "payroll office staff contacts",
+    "decedents in FEGLI-related processes"
+  ],
+  "internal_actors": [],
+  "external_actors": [
+    "Treasury's Financial Management System Web Application Infrastructure (FMS TWAI)",
+    "Treasury for benefit payment processing"
+  ],
+  "data_categories": [
+    "full name",
+    "phone number",
+    "email address",
+    "Social Security number",
+    "mailing address",
+    "date of birth",
+    "claim number",
+    "account number",
+    "date of death",
+    "amount received"
+  ],
+  "sensitive_data_present": "unclear",
+  "data_sources": [],
+  "sharing_present": "yes",
+  "sharing_recipients": [
+    "Treasury's Financial Management System Web Application Infrastructure (FMS TWAI)",
+    "Treasury for benefit payment processing"
+  ],
+  "retention_present": "yes",
+  "retention_text": "The retention schedule applicable to the records in BFMS is General Records Schedule (GRS) 1.1 Financial Management and Reporting Records, Item 010. The records in BFMS are maintained according to the retention schedule ... which requires records to be destroyed six years after final payment or cancellation, or retained longer if required for business use.",
+  "safeguards": [
+    "Establish policies to avoid unnecessary PII collection and redact PII if collected unnecessarily.",
+    "Implement strict access procedures and role-based limitation of access.",
+    "Adhere to the applicable records schedule for retention and destruction."
+  ],
+  "notice_consent_redress": [],
+  "legal_authority": [
+    "31 U.S.C. Subtitle II and Subtitle III; Chief Financial Officers Act of 1990; Federal Financial Management Improvement Act of 1996",
+    "OPM/Internal-23 Financial Management Records SORN"
+  ],
+  "governance_roles": [],
+  "stated_privacy_risks": [
+    "Unnecessary collection and maintenance of PII",
+    "Unauthorized access or unauthorized use by authorized users",
+    "Over-retention of information"
+  ],
+  "stated_mitigations": [
+    "Establish policies to avoid unnecessary PII collection and redact PII if collected unnecessarily.",
+    "Implement strict access procedures and role-based limitation of access.",
+    "Adhere to the applicable records schedule for retention and destruction."
+  ],
+  "residual_concerns": []
+}

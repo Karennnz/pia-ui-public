@@ -1,0 +1,21 @@
+{
+  "nodes": [
+    { "id": "beneficiary", "label": "Medicare beneficiary", "type": "subject" },
+    { "id": "claims", "label": "Claims / EOB data", "type": "data" },
+    { "id": "bbapi", "label": "Blue Button API", "type": "system" },
+    { "id": "tpa", "label": "Beneficiary-authorized third-party app", "type": "recipient" },
+    { "id": "mymedicare", "label": "MyMedicare.gov authentication", "type": "external_actor" },
+    { "id": "admins", "label": "CMS admins and support users", "type": "internal_actor" },
+    { "id": "token", "label": "Authorization token + revocation", "type": "safeguard" },
+    { "id": "crypto", "label": "Encryption + MFA + logging", "type": "safeguard" }
+  ],
+  "edges": [
+    { "source": "beneficiary", "target": "mymedicare", "label": "authenticates through" },
+    { "source": "beneficiary", "target": "bbapi", "label": "authorizes access via" },
+    { "source": "bbapi", "target": "claims", "label": "mediates access to" },
+    { "source": "bbapi", "target": "tpa", "label": "shares via secure API when authorized" },
+    { "source": "bbapi", "target": "admins", "label": "managed by" },
+    { "source": "bbapi", "target": "token", "label": "controlled by" },
+    { "source": "bbapi", "target": "crypto", "label": "protected by" }
+  ]
+}

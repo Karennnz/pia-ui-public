@@ -1,0 +1,245 @@
+{
+  "doc_id": "PIA-PILOT-003",
+  "model": "gpt-5.2",
+  "prompt_condition": "P3_decision_tree_taxonomy",
+  "document_summary": "PIA for CFPB’s use of Qualtrics as an externally hosted, FedRAMP-authorized enterprise survey tool. Qualtrics is used to create/manage web-based surveys and related reporting/analytics. Surveys may collect limited PII (e.g., names and contact info) and may also collect website feedback metrics (impressions/clicks) and optional “embedded data” about web visitors’ interactions/navigation (mostly off by default and enabled only after internal review). The Bureau states it does not share raw individual survey responses with third parties; anonymized responses may be shared. Notice/consent options are described for surveys and for persistent-cookie-based website metrics (up to 90 days unless deleted).",
+  "decision_tree_summary": {
+    "1_what_data_is_collected": {
+      "summary": "Survey data that may include limited PII (names, basic contact info), non-sensitive business info, work contact info, demographic range, affiliation to population groups; open-ended responses may include PII. Website feedback metrics: impressions and clicks. Optional embedded data about web interactions/navigation (recorded site history via persistent cookies, event tracking, current page URL, referrer, search term, HTML on site, value from cookie).",
+      "evidence_spans": [
+        "Surveys are typically used by the Bureau to collect data from survey respondents, which may include a limited amount of PII (i.e., names and basic contact information), non-sensitive business information, work-related contact information ... demographic range ... and affiliation to certain population groups ... It is also possible that survey answers may contain PII; for example, there is an open- ended text box where survey participants may submit PII.",
+        "The update to this PIA also considers the collection of website feedback metrics, including the number of impressions and number of clicks.",
+        "These website feedback metrics also allow the Bureau to use “embedded data” to capture additional information about web visitors who take a survey, including information about how a user is interacting with, or navigating, a webpage: ... Recorded Site History ... Event Tracking ... Current Page URL ... Page Referrer ... Search Term ... HTML on Site ... Value from Cookie"
+      ]
+    },
+    "2_who_is_it_about": {
+      "summary": "Survey respondents including Bureau employees/contractors, consumers, Salesforce application users (consumers, entities, Bureau staff), and the public (including government agency representatives). Web visitors to consumerfinance.gov (and potentially SF community portals) who see web intercepts and/or take surveys.",
+      "evidence_spans": [
+        "Some examples of different purposes for the use of Qualtrics include: • Obtain feedback from Bureau employees and contractors ... • Obtain feedback from consumers ... • Obtain feedback from Salesforce application users (consumers, entities, Bureau staff) ... • Obtain feedback from the public, including consumers, entities, and government agencies representatives ...",
+        "Surveys developed through Qualtrics are sent to survey participants via hyperlink either by email or by posting the hyperlink to pages on consumerfinance.gov or applicable Salesforce (SF) community portals."
+      ]
+    },
+    "3_how_is_it_collected": {
+      "summary": "Collected via web-based surveys accessed through hyperlinks sent by email or posted on CFPB web pages/SF portals; may include open-ended text entry. Website feedback metrics collected via web intercepts and persistent cookies (Tier 2) when enabled; pop-up notification described for metrics collection.",
+      "evidence_spans": [
+        "Surveys developed through Qualtrics are sent to survey participants via hyperlink either by email or by posting the hyperlink to pages on consumerfinance.gov or applicable Salesforce (SF) community portals.",
+        "there is an open- ended text box where survey participants may submit PII.",
+        "Recorded Site History: ... stored on “persistent cookies”, also known as “Tier 2 web measurement and customization technologies” that website feedback places on the browser.",
+        "Notice of the collection of visitor metrics is provided via “pop-up” notification statement upon accessing the site."
+      ]
+    },
+    "4_who_can_access_it_internally": {
+      "summary": "“Authorized Bureau offices/users” access PII/survey results; Qualtrics is available to all program offices. Role-based access controls and audit log reviews are listed, but specific roles/permissions are not detailed in the visible text.",
+      "evidence_spans": [
+        "PII collected by Qualtrics is used by authorized Bureau offices to track, manage, and report on survey results.",
+        "Qualtrics offers a variety of reporting and analytics tools that allow authorized Bureau users to track survey results and configure customized reports.",
+        "Qualtrics is an enterprise software available to all program offices at the Bureau.",
+        "▪ Role-based Access Controls;",
+        "▪ Recurring Audit Log(s) Reviews;"
+      ]
+    },
+    "5_who_receives_it_externally": {
+      "summary": "Qualtrics hosts the software externally (vendor hosting implied access/processing). Bureau states it does not share data collected through Qualtrics with third parties, except that anonymized survey responses may be shared; raw individual responses will not be shared.",
+      "evidence_spans": [
+        "The software is hosted externally by Qualtrics and is Federal Risk and Authorization Management Program (FedRAMP) authorized.",
+        "Anonymized survey responses may be shared with third parties, however raw data (individual survey responses) will not be shared.",
+        "The Bureau does not share any data collected through Qualtrics with third parties. Anonymized survey responses may be shared with third parties, however raw data (e.g., individual survey responses) will not be shared."
+      ]
+    },
+    "6_what_uses_or_actions_are_performed": {
+      "summary": "Generate/manage surveys; track/manage/report survey results; contact respondents; reporting/analytics; support data-driven decisions about public-facing web content using website feedback metrics/embedded data. Internal approval processes for surveys and for enabling metrics/embedded data.",
+      "evidence_spans": [
+        "Qualtrics provides the Bureau with the capability to generate and manage web -based surveys.",
+        "PII collected through Qualtrics is used by authorized Bureau offices as a means to contact survey respondents, and may also be used to track, manage, and report on survey results.",
+        "The purpose of the collection of website feedback metrics and embedded data is to supporting data-driven decisions about public-facing web content.",
+        "These features are disabled by default, which means they will only be engaged and turned on after a review through internal processes at the Bureau."
+      ]
+    },
+    "7_what_controls_are_stated": {
+      "summary": "FedRAMP authorization; standard CFPB privacy protections; internal approval/review processes; privacy team consultation; technical/admin controls including audit log reviews, privacy training, incident response plan, cybersecurity policy compliance, RBAC, extract logging and 90-day reviews, SOPs, personnel security/background checks; records schedule dependent on specific collections.",
+      "evidence_spans": [
+        "Qualtrics meets FedRAMP standards.",
+        "Yes, all standard CFPB privacy protections and security controls apply.",
+        "Requests to administer surveys must be approved through internal processes that align with the Bureau's internal policy for collecting and protecting sensitive information and PII.",
+        "The Privacy team consults regularly with the system owner on any potential privacy concerns, such as the types of PII that can be processed through the Qualtrics tool.",
+        "▪ Recurring Audit Log(s) Reviews; ▪ CFPB Personnel Privacy Training; ▪ CFPB Privacy Incident Response and Recovery Plan; ▪ Compliance with CFPB/Federal cybersecurity policy and procedures; ... ▪ Extract logging and 90-day reviews; ... ▪ Role-based Access Controls; ... ▪ Personnel Security including background checks."
+      ]
+    },
+    "8_participation_notice_redress": {
+      "summary": "Individuals can decline to provide personal data/consent; can remain anonymous by opting out of providing personal info; when necessary, a Privacy Act Statement or privacy notice is provided with purpose/use and opt-out info. For website metrics, pop-up notice describes persistent cookies, refusal instructions, and points to CFPB Privacy Policy; users can decline to complete a survey. Access/redress mechanisms are not clearly described beyond these choices.",
+      "evidence_spans": [
+        "Individuals can decline to provide their personal data or to consent to particular uses of their information.",
+        "Individuals participating in Bureau surveys may choose to remain anonymous by opting out of providing personal information.",
+        "In instances where collection of personal data is necessary ... a Privacy Act Statement or privacy notice is made available to survey participants, instructing them about the intended purpose and use of their PII and whether or how they may opt-out",
+        "Notice of the collection of visitor metrics is provided via “pop-up” notification statement ... Users are informed of their right to refuse cookies and how to ensure that refusal is effective. Finally, users are directed to the Bureau’s Privacy Policy for further details",
+        "Regarding the collection of website metrics and “embedded data,” individuals have the option to decline to complete a survey."
+      ]
+    },
+    "9_retention_disposal": {
+      "summary": "Persistent cookies for website metrics remain up to 90 days unless deleted. Records schedule is stated as dependent on specific collections processed through Qualtrics; no specific retention periods for survey/PII data are provided in the visible text.",
+      "evidence_spans": [
+        "These cookies do not collect personal information on users, however they remain on a user’s browser for up to 90 days unless deleted.",
+        "▪ Records Schedule Submitted to/Approved by National Archives and Records Administration: dependent on specific collections processed through Qualtrics;"
+      ]
+    },
+    "10_missing_or_underspecified": {
+      "summary": "Key specifics are deferred to other PIAs or “internal processes”: exact data elements per survey, when/which embedded data fields will be enabled, detailed internal access roles, vendor access/processing terms, concrete retention/disposal for survey data, and how individuals can access/correct data or obtain redress. Also unclear how anonymization is performed before sharing.",
+      "evidence_spans": [
+        "As this PIA applies solely to the Qualtrics tool ... will be addressed in other PIAs addressing those specific collections.",
+        "Efforts to minimize a specific collection of information will also be addressed in the PIA applicable to that collection.",
+        "Whether a specific embedded data field is enabled will be assessed on a case-by-case basis via internal processes at the Bureau.",
+        "Records Schedule ... dependent on specific collections processed through Qualtrics;",
+        "Anonymized survey responses may be shared with third parties, however raw data (individual survey responses) will not be shared."
+      ]
+    }
+  },
+  "predicted_risks": [
+    {
+      "risk_category": "third_party_vendor",
+      "explanation": "Qualtrics is externally hosted, implying a vendor processes/stores CFPB survey data (including potential PII). The visible text does not describe vendor contractual/privacy terms, vendor access limitations, or how CFPB ensures vendor handling aligns with CFPB requirements beyond FedRAMP and general controls.",
+      "evidence_spans": [
+        "The software is hosted externally by Qualtrics and is Federal Risk and Authorization Management Program (FedRAMP) authorized.",
+        "PII collected through Qualtrics is protected under normal Bureau policies and procedures governing the protection and internal use of PII."
+      ],
+      "confidence": 0.64,
+      "status": "predicted"
+    },
+    {
+      "risk_category": "data_minimization",
+      "explanation": "Surveys can collect PII and open-ended responses may include additional PII; embedded data options include capturing site history, URLs, referrers, search terms, HTML on site, and cookie values. Although many features are off by default and reviewed case-by-case, the tool enables broader collection than may be necessary for some survey purposes, and the visible text defers minimization specifics to other PIAs/internal processes.",
+      "evidence_spans": [
+        "It is also possible that survey answers may contain PII; for example, there is an open- ended text box where survey participants may submit PII.",
+        "Website feedback metrics allow for the use of embedded data to capture additional pieces of information about web visitors who take a survey.",
+        "Recorded Site History: This captures all the sites a visitor has visited that have the project code on the page.",
+        "HTML on Site: ... capture values or information entered onto a form displayed on the page outside of the actual survey",
+        "Efforts to minimize a specific collection of information will also be addressed in the PIA applicable to that collection."
+      ],
+      "confidence": 0.7,
+      "status": "predicted"
+    },
+    {
+      "risk_category": "openness_transparency",
+      "explanation": "Notice is described for surveys (Privacy Act Statement/privacy notice when needed) and for website metrics (pop-up). However, the notice is stated as not applicable when session tracking is disabled/blocked, and the PIA is tool-level with many specifics deferred, which may limit transparency about what is collected/used in any given deployment (especially embedded data fields enabled case-by-case).",
+      "evidence_spans": [
+        "In instances where collection of personal data is necessary ... a Privacy Act Statement or privacy notice is made available to survey participants",
+        "Notice of the collection of visitor metrics is provided via “pop-up” notification statement upon accessing the site.",
+        "The notification statement is not applicable to users accessing the site with session tracking features disabled or blocked.",
+        "Whether a specific embedded data field is enabled will be assessed on a case-by-case basis via internal processes at the Bureau."
+      ],
+      "confidence": 0.58,
+      "status": "predicted"
+    },
+    {
+      "risk_category": "individual_participation",
+      "explanation": "The PIA describes the ability to decline providing data/decline cookies and to opt out of providing personal information, but it does not clearly describe how individuals can access, correct, or obtain redress for information about them collected via Qualtrics (beyond general notice/opt-out language).",
+      "evidence_spans": [
+        "Individuals can decline to provide their personal data or to consent to particular uses of their information.",
+        "Individuals participating in Bureau surveys may choose to remain anonymous by opting out of providing personal information.",
+        "Describe ... (c) access the information that pertains to them; or (d) obtain redress.",
+        "Finally, users are directed to the Bureau’s Privacy Policy for further details"
+      ],
+      "confidence": 0.55,
+      "status": "predicted"
+    },
+    {
+      "risk_category": "retention_disposal",
+      "explanation": "Apart from cookie duration (up to 90 days), retention/disposal for survey responses and any collected PII is not specified in the visible text; it is described as dependent on specific collections and records schedules, which may create risk of inconsistent or unclear retention practices across surveys.",
+      "evidence_spans": [
+        "These cookies ... remain on a user’s browser for up to 90 days unless deleted.",
+        "Records Schedule ... dependent on specific collections processed through Qualtrics;"
+      ],
+      "confidence": 0.62,
+      "status": "predicted"
+    },
+    {
+      "risk_category": "limits_on_sharing",
+      "explanation": "The Bureau states raw individual responses will not be shared, but anonymized responses may be shared with third parties. The visible text does not explain the anonymization method or thresholds, leaving uncertainty about re-identification risk depending on survey content (e.g., open-ended PII, small populations, demographic ranges).",
+      "evidence_spans": [
+        "Anonymized survey responses may be shared with third parties, however raw data (individual survey responses) will not be shared.",
+        "It is also possible that survey answers may contain PII; for example, there is an open- ended text box where survey participants may submit PII."
+      ],
+      "confidence": 0.6,
+      "status": "predicted"
+    }
+  ],
+  "predicted_mitigations": [
+    {
+      "target_risk_category": "security",
+      "mitigation": "Rely on FedRAMP authorization and CFPB technical/administrative controls (RBAC, audit log reviews, incident response, cybersecurity policy compliance, personnel security) to protect confidentiality/integrity/availability of data processed through Qualtrics.",
+      "evidence_spans": [
+        "Qualtrics meets FedRAMP standards.",
+        "The Bureau uses the following technical and administrative controls ... Recurring Audit Log(s) Reviews; ... Privacy Incident Response and Recovery Plan; ... Role-based Access Controls; ... Personnel Security including background checks."
+      ],
+      "confidence": 0.78,
+      "status": "explicit"
+    },
+    {
+      "target_risk_category": "data_minimization",
+      "mitigation": "Keep website feedback metrics and embedded data fields disabled by default and enable only after case-by-case internal review/approval processes aligned with CFPB policy for collecting/protecting PII.",
+      "evidence_spans": [
+        "These features are disabled by default, which means they will only be engaged and turned on after a review through internal processes at the Bureau.",
+        "The website feedback metrics and embedded data fields listed above are all optional, and the default setting is that they are not enabled.",
+        "Requests to administer surveys must be approved through internal processes that align with the Bureau's internal policy for collecting and protecting sensitive information and PII."
+      ],
+      "confidence": 0.8,
+      "status": "explicit"
+    },
+    {
+      "target_risk_category": "accountability_auditing",
+      "mitigation": "Use recurring audit log reviews and extract logging with 90-day reviews, plus SOPs and privacy training, to create accountability for appropriate collection/use/disclosure/retention.",
+      "evidence_spans": [
+        "▪ Recurring Audit Log(s) Reviews;",
+        "▪ Extract logging and 90-day reviews;",
+        "▪ Policy and Standard Operating Procedures;",
+        "▪ CFPB Personnel Privacy Training;"
+      ],
+      "confidence": 0.74,
+      "status": "explicit"
+    },
+    {
+      "target_risk_category": "openness_transparency",
+      "mitigation": "Provide Privacy Act Statements/privacy notices for surveys when personal data is necessary, and provide pop-up notification for visitor metrics with cookie refusal instructions and link to CFPB Privacy Policy.",
+      "evidence_spans": [
+        "In instances where collection of personal data is necessary ... a Privacy Act Statement or privacy notice is made available to survey participants",
+        "Notice of the collection of visitor metrics is provided via “pop-up” notification statement ... Users are informed of their right to refuse cookies and how to ensure that refusal is effective. Finally, users are directed to the Bureau’s Privacy Policy"
+      ],
+      "confidence": 0.77,
+      "status": "explicit"
+    },
+    {
+      "target_risk_category": "limits_on_sharing",
+      "mitigation": "Do not share raw/individual survey responses externally; only anonymized responses may be shared.",
+      "evidence_spans": [
+        "Anonymized survey responses may be shared with third parties, however raw data (individual survey responses) will not be shared.",
+        "The Bureau does not share any data collected through Qualtrics with third parties. Anonymized survey responses may be shared with third parties, however raw data (e.g., individual survey responses) will not be shared."
+      ],
+      "confidence": 0.73,
+      "status": "explicit"
+    }
+  ],
+  "major_uncertainties": [
+    "What specific contractual/privacy terms govern Qualtrics’ handling of CFPB data (e.g., vendor access, subcontractors, data location, breach notification), beyond the statement that Qualtrics is FedRAMP authorized? (Need reviewer clarification; not described in visible text.)",
+    "How is “anonymized survey responses” defined and implemented (e.g., de-identification method, suppression for small cells, handling of open-ended text that may contain PII) before sharing with third parties?",
+    "What are the concrete retention and disposal periods for survey responses/PII stored in Qualtrics for different survey types, and how are they enforced, given the statement that records schedules are collection-dependent?",
+    "Which internal roles/program offices can access which categories of data in Qualtrics (least privilege details), and how access is approved/revoked, beyond general statements of “authorized users” and RBAC?",
+    "For embedded data fields (recorded site history, HTML on site, cookie values, etc.), what criteria are used in the case-by-case internal process to determine necessity/proportionality, and how is this documented for each deployment?",
+    "What mechanisms exist for individuals to access/correct their data or obtain redress for Qualtrics-collected information, beyond the ability to decline participation/decline cookies and being directed to the CFPB Privacy Policy?"
+  ],
+  "official_hidden_risks": [
+    "Limits on uses and sharing of information"
+  ],
+  "comparison_summary": {
+    "matched": [
+      "Limits on uses and sharing of information"
+    ],
+    "missed": [],
+    "unsupported": [
+      "data_minimization",
+      "individual_participation",
+      "openness_transparency",
+      "retention_disposal",
+      "third_party_vendor"
+    ]
+  },
+  "is_limitation_case": true
+}

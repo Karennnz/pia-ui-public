@@ -1,0 +1,108 @@
+{
+  "system_purpose": [
+    {
+      "page": 1,
+      "quote": "PII collected by Qualtrics is used by authorized Bureau offices to track, manage, and report on survey results."
+    },
+    {
+      "page": 2,
+      "quote": "Qualtrics provides the Bureau with the capability to generate and manage web-based surveys."
+    }
+  ],
+  "data_subjects": [
+    {
+      "page": 2,
+      "quote": "Surveys developed through Qualtrics are sent to survey participants ..."
+    },
+    {
+      "page": 4,
+      "quote": "... capture additional information about web visitors who take a survey ..."
+    }
+  ],
+  "data_categories": [
+    {
+      "page": 4,
+      "quote": "Surveys are typically used by the Bureau to collect data from survey respondents, which may include a limited amount of PII (i.e., names and basic contact information) ... demographic range ... and affiliation to certain population groups ..."
+    },
+    {
+      "page": 5,
+      "quote": "The update to this PIA also considers the collection of website feedback metrics, including the number of impressions and number of clicks."
+    }
+  ],
+  "sharing_present": [
+    {
+      "page": 9,
+      "quote": "Anonymized survey responses may be shared with third parties, however raw data (individual survey responses) will not be shared."
+    }
+  ],
+  "sharing_recipients": [
+    {
+      "page": 9,
+      "quote": "Anonymized survey responses may be shared with third parties, however raw data (individual survey responses) will not be shared."
+    },
+    {
+      "page": 3,
+      "quote": "Only individuals with a 'need to know' will be granted access to data associated with the Qualtrics survey responses ..."
+    }
+  ],
+  "retention_present": [
+    {
+      "page": 10,
+      "quote": "The Bureau uses the following technical and administrative controls to secure the data and create accountability for the Bureau's appropriate collection, use, disclosure, and retention of the information processed through the Qualtrics tool ..."
+    }
+  ],
+  "privacy_risks": [
+    {
+      "page": 3,
+      "quote": "The primary risk associated with Qualtrics is the risk related to: • Limits on Uses and Sharing of Information"
+    }
+  ],
+  "mitigations": [
+    {
+      "page": 3,
+      "quote": "Only individuals with a 'need to know' will be granted access to data associated with the Qualtrics survey responses, and they will only be able to access specified information based on their role and allocated system permission set."
+    },
+    {
+      "page": 4,
+      "quote": "The System Administrator for Qualtrics is the only authorized user able to create and remove Qualtrics users ... Authorized users will access Qualtrics through the Bureau's single sign-on (SSO) service ..."
+    },
+    {
+      "page": 5,
+      "quote": "These website feedback metrics also allow the Bureau to use 'embedded data' ... These features are disabled by default ..."
+    }
+  ],
+  "legal_authority": [
+    {
+      "page": 2,
+      "quote": "The establishment of the use of Qualtrics is authorized by Sections 1011, 1012, and 1021 of the Dodd-Frank Act."
+    },
+    {
+      "page": 2,
+      "quote": "There are no System of Records Notices (SORNs) or Paperwork Reduction Act (PRA) approvals that apply to Qualtrics, which is a tool; specific collections that require SORNs or PRA approvals are addressed in compliance documentation specific to those collections."
+    }
+  ],
+  "qa_items": [
+    {
+      "page": 9,
+      "quote": "Anonymized survey responses may be shared with third parties, however raw data (individual survey responses) will not be shared."
+    },
+    {
+      "page": 3,
+      "quote": "The primary risk associated with Qualtrics is the risk related to: • Limits on Uses and Sharing of Information"
+    },
+    {
+      "page": 5,
+      "quote": "These website feedback metrics ... are all optional, and the default setting is that they are not enabled."
+    }
+  ],
+  "scenario_items": [
+    {
+      "page": 5,
+      "quote": "These features are disabled by default, which means they will only be engaged and turned on after a review through internal processes at the Bureau."
+    },
+    {
+      "page": 9,
+      "quote": "Anonymized survey responses may be shared with third parties, however raw data (individual survey responses) will not be shared."
+    }
+  ]
+}

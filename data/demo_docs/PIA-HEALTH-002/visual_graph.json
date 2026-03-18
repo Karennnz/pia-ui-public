@@ -1,0 +1,21 @@
+{
+  "nodes": [
+    { "id": "visitor", "label": "CMS website visitor / Facebook user", "type": "subject" },
+    { "id": "signals", "label": "Cookies, pixels, ad interaction signals", "type": "data" },
+    { "id": "system", "label": "CMS Facebook Ads TPWA", "type": "system" },
+    { "id": "facebook", "label": "Facebook advertising platform", "type": "recipient" },
+    { "id": "reports", "label": "Aggregated performance reports", "type": "data" },
+    { "id": "cms", "label": "CMS communications/web teams", "type": "internal_actor" },
+    { "id": "optout", "label": "Tealium / AdChoices / browser opt-out", "type": "safeguard" },
+    { "id": "notice", "label": "Privacy notices + periodic platform review", "type": "safeguard" }
+  ],
+  "edges": [
+    { "source": "visitor", "target": "system", "label": "is targeted through" },
+    { "source": "system", "target": "signals", "label": "relies on" },
+    { "source": "system", "target": "facebook", "label": "operates on" },
+    { "source": "system", "target": "reports", "label": "returns" },
+    { "source": "reports", "target": "cms", "label": "used by" },
+    { "source": "system", "target": "optout", "label": "mitigated by" },
+    { "source": "system", "target": "notice", "label": "mitigated by" }
+  ]
+}

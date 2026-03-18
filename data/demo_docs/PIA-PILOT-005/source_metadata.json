@@ -1,0 +1,13 @@
+{
+  "doc_id": "PIA-PILOT-005",
+  "title": "Consumer Response System PIA v2",
+  "institution": "CFPB",
+  "repository_url": "https://www.consumerfinance.gov/privacy/privacy-impact-assessments/",
+  "document_url": "https://files.consumerfinance.gov/f/documents/cfpb_consumer-response-system-pia-v2_2024-08.pdf",
+  "system_name": "Consumer Response System (CRS)",
+  "annotation_status": "pilot_v0_grounded",
+  "hero_role": "main",
+  "use_for_privacy_map": true,
+  "use_for_hidden_risk": true,
+  "is_limitation_case": false
+}

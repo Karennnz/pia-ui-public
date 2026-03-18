@@ -1,0 +1,124 @@
+{
+  "system_purpose": [
+    {
+      "page": 2,
+      "quote": "The Benefits Financial Management System (BFMS) is a group of eight applications ... used to manage and administer financial transactions ... supports the creation of financial reports and financial statements ... provides the data to support the forecasting of health benefit programs, and tracks receipts and payments ..."
+    },
+    {
+      "page": 2,
+      "quote": "The Office of the Chief Financial Officer (OCFO) uses the Benefits Financial Management System (BFMS) to manage and administer the Office of Personnel Management's (OPM) financial responsibilities ..."
+    }
+  ],
+  "data_subjects": [
+    {
+      "page": 6,
+      "quote": "NPPA: This application collects PII about the retirement beneficiaries, annuitants, and survivors ..."
+    },
+    {
+      "page": 6,
+      "quote": "POMF: This application collects payroll office point-of-contact information for key staff who work in those offices."
+    },
+    {
+      "page": 7,
+      "quote": "EA: This application contains PII about individuals who enrolled in FEGLI, passed away, and MetLife cannot identify the beneficiary."
+    }
+  ],
+  "data_categories": [
+    {
+      "page": 6,
+      "quote": "The PII includes full name, phone number, and email address."
+    },
+    {
+      "page": 6,
+      "quote": "The PII about each recipient or payor is their full name, Social Security number (SSN), mailing address, and date of birth."
+    },
+    {
+      "page": 7,
+      "quote": "The PII about each employee and annuitant is their individual's full name, SSN, account number, mailing address, date of birth, email address, and phone number."
+    }
+  ],
+  "sharing_present": [
+    {
+      "page": 13,
+      "quote": "Financial information in BFMS is shared with Treasury's Financial Management System Web Application Infrastructure (FMS TWAI)."
+    }
+  ],
+  "sharing_recipients": [
+    {
+      "page": 13,
+      "quote": "Financial information in BFMS is shared with Treasury's Financial Management System Web Application Infrastructure (FMS TWAI). The purpose of this connection is to reduce government operating costs ... and facilitate benefit payment."
+    }
+  ],
+  "retention_present": [
+    {
+      "page": 5,
+      "quote": "The retention schedule applicable to the records in BFMS is General Records Schedule (GRS) 1.1 Financial Management and Reporting Records, Item 010."
+    },
+    {
+      "page": 11,
+      "quote": "The records in BFMS are maintained according to the retention schedule ... which requires records to be destroyed six years after final payment or cancellation, or retained longer if required for business use."
+    }
+  ],
+  "privacy_risks": [
+    {
+      "page": 8,
+      "quote": "Privacy Risk: There is a risk that PII will be unnecessarily collected and maintained in BFMS."
+    },
+    {
+      "page": 10,
+      "quote": "Privacy Risk: There is a risk that an unauthorized user will access the system or that an authorized user will access the system for an unauthorized purpose."
+    },
+    {
+      "page": 11,
+      "quote": "Privacy Risk: There is a risk that the information in BFMS will be retained for longer than is necessary to achieve the business purpose for which it was collected."
+    }
+  ],
+  "mitigations": [
+    {
+      "page": 8,
+      "quote": "Mitigation: BFMS has mitigated this risk by establishing effective policies to avoid unnecessary collection of PII and to redact PII if it is collected ..."
+    },
+    {
+      "page": 10,
+      "quote": "Mitigation: This risk is mitigated by implementing strict procedures for individuals to obtain access and limiting that access consistent with their roles."
+    },
+    {
+      "page": 11,
+      "quote": "Mitigation: This risk is mitigated by adhering to the applicable records schedule, which addresses the business need to retain the information."
+    }
+  ],
+  "legal_authority": [
+    {
+      "page": 5,
+      "quote": "Several statutes and other authorities support the collection of the information contained in BFMS. These include: 31 U.S.C. Subtitle II ... 31 U.S.C. Subtitle III ... The Chief Financial Officers Act of 1990 ... and the Federal Financial Management Improvement Act (FFMIA) of 1996 ..."
+    },
+    {
+      "page": 5,
+      "quote": "The relevant SORN is OPM/Internal—23, Financial Management Records."
+    }
+  ],
+  "qa_items": [
+    {
+      "page": 6,
+      "quote": "The PII about each recipient or payor is their full name, Social Security number (SSN), mailing address, and date of birth."
+    },
+    {
+      "page": 11,
+      "quote": "... records to be destroyed six years after final payment or cancellation, or retained longer if required for business use."
+    },
+    {
+      "page": 13,
+      "quote": "Financial information in BFMS is shared with Treasury's Financial Management System Web Application Infrastructure (FMS TWAI)."
+    }
+  ],
+  "scenario_items": [
+    {
+      "page": 13,
+      "quote": "Financial information in BFMS is shared with Treasury's Financial Management System Web Application Infrastructure (FMS TWAI) ... and facilitate benefit payment."
+    },
+    {
+      "page": 10,
+      "quote": "Individuals do not have direct access to the system and therefore the system itself does not provide any notice to the individuals whose information it contains. There is no opportunity for individuals to consent to having information included in the system."
+    }
+  ]
+}

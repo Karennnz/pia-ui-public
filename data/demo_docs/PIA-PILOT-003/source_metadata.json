@@ -1,0 +1,13 @@
+{
+  "doc_id": "PIA-PILOT-003",
+  "title": "Qualtrics PIA",
+  "institution": "CFPB",
+  "repository_url": "https://www.consumerfinance.gov/privacy/privacy-impact-assessments/",
+  "document_url": "https://files.consumerfinance.gov/f/documents/cfpb_PIA_Qualtrics.pdf",
+  "system_name": "Qualtrics",
+  "annotation_status": "pilot_v0_grounded",
+  "hero_role": "limitation",
+  "use_for_privacy_map": true,
+  "use_for_hidden_risk": true,
+  "is_limitation_case": true
+}

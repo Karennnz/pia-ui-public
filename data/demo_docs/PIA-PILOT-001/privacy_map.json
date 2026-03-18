@@ -1,0 +1,57 @@
+{
+  "system_name": "CFPB Use of Social Media",
+  "system_purpose": "Engage the public in CFPB's mission and its work and increase operational transparency.",
+  "data_subjects": [
+    "members of the public",
+    "consumers interacting with CFPB through social media"
+  ],
+  "internal_actors": [],
+  "external_actors": [
+    "CFPB staff",
+    "the public via social media platforms",
+    "third-party social media platforms"
+  ],
+  "data_categories": [
+    "name",
+    "username",
+    "email address",
+    "IP address",
+    "geographic information",
+    "demographic information",
+    "questions or complaints submitted through social media"
+  ],
+  "sensitive_data_present": "unclear",
+  "data_sources": [],
+  "sharing_present": "yes",
+  "sharing_recipients": [
+    "CFPB staff",
+    "the public via social media platforms",
+    "third-party social media platforms"
+  ],
+  "retention_present": "yes",
+  "retention_text": "CFPB uses the federal-compatible Terms of Service agreements ... and complies with the laws and regulations on security, privacy, accessibility, records retention, and ethical use when using the tools. The CFPB will manage computer and paper records as permanent records until NARA approves the CFPB's records disposition schedule ...",
+  "safeguards": [
+    "Provide pop-up notice when redirecting users to third-party websites with different privacy policies.",
+    "Provide guidance telling consumers not to send personal information through social media and directing them to secure channels.",
+    "Redact personal information from screenshots before storing or sharing them."
+  ],
+  "notice_consent_redress": [],
+  "legal_authority": [
+    "12 U.S.C. §§ 5491, 5492 and 5511",
+    "CFPB.006 Social Networks and Citizen Engagement SORN"
+  ],
+  "governance_roles": [],
+  "stated_privacy_risks": [
+    "Openness and transparency risks",
+    "Individual participation risks",
+    "Data minimization risks",
+    "Security risks",
+    "Accountability risks"
+  ],
+  "stated_mitigations": [
+    "Provide pop-up notice when redirecting users to third-party websites with different privacy policies.",
+    "Provide guidance telling consumers not to send personal information through social media and directing them to secure channels.",
+    "Redact personal information from screenshots before storing or sharing them."
+  ],
+  "residual_concerns": []
+}

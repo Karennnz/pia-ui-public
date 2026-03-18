@@ -1,0 +1,131 @@
+{
+  "nodes": [
+    {
+      "id": "system",
+      "label": "Consumer Response System (CRS)",
+      "type": "system"
+    },
+    {
+      "id": "subject_1",
+      "label": "consumers submitting complaints or inquiries",
+      "type": "subject"
+    },
+    {
+      "id": "subject_2",
+      "label": "portal users from companies",
+      "type": "subject"
+    },
+    {
+      "id": "subject_3",
+      "label": "portal users from government agencies",
+      "type": "subject"
+    },
+    {
+      "id": "data_1",
+      "label": "name",
+      "type": "data"
+    },
+    {
+      "id": "data_2",
+      "label": "contact information",
+      "type": "data"
+    },
+    {
+      "id": "data_3",
+      "label": "account credentials",
+      "type": "data"
+    },
+    {
+      "id": "data_4",
+      "label": "complaint narrative",
+      "type": "data"
+    },
+    {
+      "id": "recipient_1",
+      "label": "companies through the Company Portal",
+      "type": "recipient"
+    },
+    {
+      "id": "recipient_2",
+      "label": "federal/state/local government agencies through the Government Portal",
+      "type": "recipient"
+    },
+    {
+      "id": "recipient_3",
+      "label": "Congressional offices",
+      "type": "recipient"
+    },
+    {
+      "id": "safeguard_1",
+      "label": "Restrict system access to authorized users and limit access by role.",
+      "type": "safeguard"
+    },
+    {
+      "id": "safeguard_2",
+      "label": "Restrict bulk downloads and require agreements/attestations for external governm",
+      "type": "safeguard"
+    }
+  ],
+  "edges": [
+    {
+      "source": "subject_1",
+      "target": "system",
+      "label": "provides data to"
+    },
+    {
+      "source": "subject_2",
+      "target": "system",
+      "label": "provides data to"
+    },
+    {
+      "source": "subject_3",
+      "target": "system",
+      "label": "provides data to"
+    },
+    {
+      "source": "system",
+      "target": "data_1",
+      "label": "processes"
+    },
+    {
+      "source": "system",
+      "target": "data_2",
+      "label": "processes"
+    },
+    {
+      "source": "system",
+      "target": "data_3",
+      "label": "processes"
+    },
+    {
+      "source": "system",
+      "target": "data_4",
+      "label": "processes"
+    },
+    {
+      "source": "system",
+      "target": "recipient_1",
+      "label": "shares with"
+    },
+    {
+      "source": "system",
+      "target": "recipient_2",
+      "label": "shares with"
+    },
+    {
+      "source": "system",
+      "target": "recipient_3",
+      "label": "shares with"
+    },
+    {
+      "source": "system",
+      "target": "safeguard_1",
+      "label": "controlled by"
+    },
+    {
+      "source": "system",
+      "target": "safeguard_2",
+      "label": "controlled by"
+    }
+  ]
+}

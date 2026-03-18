@@ -1,0 +1,136 @@
+{
+  "system_purpose": [
+    {
+      "page": 1,
+      "quote": "What is the purpose? Manage the collection and response to consumer complaints."
+    },
+    {
+      "page": 3,
+      "quote": "Through the CRS, Consumer Response accesses, inputs, manages, and responds to consumer complaints."
+    }
+  ],
+  "data_subjects": [
+    {
+      "page": 3,
+      "quote": "The CRS collects and uses personally identifiable information (PII) of consumers and portal users who create a secure online account within the CRS ..."
+    }
+  ],
+  "data_categories": [
+    {
+      "page": 4,
+      "quote": "To create an account, all users must provide limited PII, including name and contact information, and then create a password to access the account."
+    },
+    {
+      "page": 4,
+      "quote": "... the form prompts the consumer to provide a narrative description of their issue and the proposed resolution in free-form text boxes."
+    },
+    {
+      "page": 5,
+      "quote": "The consumer also can optionally provide demographic information to be associated with their complaint, such as age or race."
+    }
+  ],
+  "sharing_present": [
+    {
+      "page": 2,
+      "quote": "... sharing consumer complaint information with prudential regulators, the Federal Trade Commission (FTC), other Federal agencies, and State agencies."
+    },
+    {
+      "page": 6,
+      "quote": "When a consumer submits a complaint about a company, Consumer Response routes the complaint — and any documents the consumer provides, including PII — directly to the company for response."
+    }
+  ],
+  "sharing_recipients": [
+    {
+      "page": 6,
+      "quote": "Company users log into the Company Portal to view and respond to complaints sent to their company."
+    },
+    {
+      "page": 6,
+      "quote": "Consumer Response shares consumer complaint information — including the associated PII — with agencies ... using a secure Government Portal."
+    },
+    {
+      "page": 7,
+      "quote": "Consumer Response makes certain de-identified consumer complaint data available to the public on its website via the Consumer Complaint Database."
+    }
+  ],
+  "retention_present": [
+    {
+      "page": 22,
+      "quote": "Records Schedule Submitted to National Archives and Records Administration ..."
+    }
+  ],
+  "privacy_risks": [
+    {
+      "page": 8,
+      "quote": "The following risk categories apply generally across the CRS: • Security ..."
+    },
+    {
+      "page": 8,
+      "quote": "The following risk categories apply generally across the CRS: ... • Awareness and Training ..."
+    },
+    {
+      "page": 8,
+      "quote": "The following risk categories apply generally across the CRS: ... • Accountability and Auditing ..."
+    },
+    {
+      "page": 8,
+      "quote": "The following risk categories apply generally across the CRS: ... • Data Minimization ..."
+    },
+    {
+      "page": 8,
+      "quote": "The following risk categories apply generally across the CRS: ... • Limits on Uses and Sharing of Information ..."
+    }
+  ],
+  "mitigations": [
+    {
+      "page": 9,
+      "quote": "The CFPB only grants access to the system to authorized users and the level of access is based on the user role within the system."
+    },
+    {
+      "page": 14,
+      "quote": "Consumer Response restricts bulk downloads to 500 complaint PDF exports at one time in a Zip ... Government Portal authorized representatives certify that their agencies agree to the terms of use ..."
+    },
+    {
+      "page": 20,
+      "quote": "Consumer Response does not publish a narrative unless the consumer explicitly consents to the publication and only after taking steps to remove PII."
+    }
+  ],
+  "legal_authority": [
+    {
+      "page": 2,
+      "quote": "The Dodd-Frank Wall Street Reform and Consumer Protection Act ... grants the CFPB authority to operate the CRS ... codified at 12 U.S.C. §§ 5491, 5492, 5493(b)(3), 5511, 5534."
+    },
+    {
+      "page": 4,
+      "quote": "Consumer complaints received and maintained by the CFPB are subject to the System of Records Notice (SORN) CFPB.005 — Consumer Response System."
+    }
+  ],
+  "qa_items": [
+    {
+      "page": 6,
+      "quote": "When a consumer submits a complaint about a company, Consumer Response routes the complaint ... directly to the company for response."
+    },
+    {
+      "page": 6,
+      "quote": "Consumer Response shares consumer complaint information ... with agencies ... using a secure Government Portal."
+    },
+    {
+      "page": 5,
+      "quote": "The consumer also can optionally provide demographic information to be associated with their complaint, such as age or race."
+    },
+    {
+      "page": 20,
+      "quote": "Consumer Response does not publish a narrative unless the consumer explicitly consents to the publication and only after taking steps to remove PII."
+    }
+  ],
+  "scenario_items": [
+    {
+      "page": 6,
+      "quote": "When a consumer submits a complaint about a company, Consumer Response routes the complaint ... directly to the company for response. The transmission to the company is made through the secure web-based Company Portal."
+    },
+    {
+      "page": 20,
+      "quote": "Consumer Response does not publish a narrative unless the consumer explicitly consents to the publication and only after taking steps to remove PII."
+    }
+  ]
+}

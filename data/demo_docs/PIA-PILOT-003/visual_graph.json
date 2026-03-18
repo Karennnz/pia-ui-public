@@ -1,0 +1,121 @@
+{
+  "nodes": [
+    {
+      "id": "system",
+      "label": "Qualtrics",
+      "type": "system"
+    },
+    {
+      "id": "subject_1",
+      "label": "survey participants",
+      "type": "subject"
+    },
+    {
+      "id": "subject_2",
+      "label": "web visitors who take surveys",
+      "type": "subject"
+    },
+    {
+      "id": "subject_3",
+      "label": "Bureau employees in some collections",
+      "type": "subject"
+    },
+    {
+      "id": "data_1",
+      "label": "names",
+      "type": "data"
+    },
+    {
+      "id": "data_2",
+      "label": "basic contact information",
+      "type": "data"
+    },
+    {
+      "id": "data_3",
+      "label": "work-related contact information",
+      "type": "data"
+    },
+    {
+      "id": "data_4",
+      "label": "demographic range",
+      "type": "data"
+    },
+    {
+      "id": "recipient_1",
+      "label": "third parties receiving anonymized survey responses",
+      "type": "recipient"
+    },
+    {
+      "id": "recipient_2",
+      "label": "authorized Bureau offices/users",
+      "type": "recipient"
+    },
+    {
+      "id": "safeguard_1",
+      "label": "Restrict access to users with a need to know and role-based permissions.",
+      "type": "safeguard"
+    },
+    {
+      "id": "safeguard_2",
+      "label": "Use single sign-on and administrator-controlled account provisioning.",
+      "type": "safeguard"
+    }
+  ],
+  "edges": [
+    {
+      "source": "subject_1",
+      "target": "system",
+      "label": "provides data to"
+    },
+    {
+      "source": "subject_2",
+      "target": "system",
+      "label": "provides data to"
+    },
+    {
+      "source": "subject_3",
+      "target": "system",
+      "label": "provides data to"
+    },
+    {
+      "source": "system",
+      "target": "data_1",
+      "label": "processes"
+    },
+    {
+      "source": "system",
+      "target": "data_2",
+      "label": "processes"
+    },
+    {
+      "source": "system",
+      "target": "data_3",
+      "label": "processes"
+    },
+    {
+      "source": "system",
+      "target": "data_4",
+      "label": "processes"
+    },
+    {
+      "source": "system",
+      "target": "recipient_1",
+      "label": "shares with"
+    },
+    {
+      "source": "system",
+      "target": "recipient_2",
+      "label": "shares with"
+    },
+    {
+      "source": "system",
+      "target": "safeguard_1",
+      "label": "controlled by"
+    },
+    {
+      "source": "system",
+      "target": "safeguard_2",
+      "label": "controlled by"
+    }
+  ]
+}

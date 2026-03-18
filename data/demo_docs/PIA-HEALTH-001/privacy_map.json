@@ -1,0 +1,74 @@
+{
+  "system_name": "Blue Button API on Fast Healthcare Interoperability Resources",
+  "system_purpose": "Enable Medicare beneficiaries to connect their Medicare claims data to third-party applications of their choosing in a structured FHIR format.",
+  "data_subjects": [
+    "Medicare beneficiaries",
+    "third-party application developers",
+    "patients and providers reflected in Medicare claims data"
+  ],
+  "internal_actors": [
+    "CMS system administrators",
+    "CMS developers and support users",
+    "authorized contractors operating on behalf of CMS"
+  ],
+  "external_actors": [
+    "third-party applications chosen by beneficiaries",
+    "external app stores where beneficiaries obtain applications",
+    "MyMedicare.gov for beneficiary authentication"
+  ],
+  "data_categories": [
+    "beneficiary name",
+    "address",
+    "birth date",
+    "gender and race",
+    "beneficiary identifier",
+    "encrypted non-reversible HICN hash",
+    "claims and explanation of benefit information",
+    "developer registration data such as name, email, organization and mobile phone"
+  ],
+  "sensitive_data_present": "yes",
+  "data_sources": [
+    "CMS National Claims History (subset of the Chronic Conditions Warehouse)",
+    "developer self-registration with BBAPI",
+    "beneficiary authentication via MyMedicare.gov"
+  ],
+  "sharing_present": "yes",
+  "sharing_recipients": [
+    "beneficiary-authorized third-party applications via a secure API"
+  ],
+  "retention_present": "yes",
+  "retention_text": "Records are retained up to 10 years under National Archives Records Schedule DAA-0440-2015-000-0001 unless longer retention is authorized.",
+  "safeguards": [
+    "Beneficiaries must explicitly authorize a third-party application and can decline or revoke access.",
+    "Multi-zone architecture separates front-end and back-end environments.",
+    "Back-end API access is limited to the front-end platform using tightly controlled certificates.",
+    "Data communication uses HTTPS/SSL and data at rest is encrypted.",
+    "Multi-factor authentication, annual access reviews, logging and anomaly monitoring support least-privilege access."
+  ],
+  "notice_consent_redress": [
+    "Beneficiaries see an authorization screen and may authorize or decline the third-party application.",
+    "Beneficiaries can revoke an application's access via MyMedicare.gov or the help desk.",
+    "The 1-800 Medicare call center can help resolve concerns about connected applications."
+  ],
+  "legal_authority": [
+    "Sections 1874(a) and 1875 of the Social Security Administration and 5 USC 301",
+    "Relevant SORNs including PECOS 09-70-0532, EDB 09-70-0502, NPS 09-70-008 and NCH 09-70-0558"
+  ],
+  "governance_roles": [
+    "administrators",
+    "developers",
+    "contractors",
+    "beneficiaries acting as authorizing users"
+  ],
+  "stated_privacy_risks": [],
+  "stated_mitigations": [
+    "Beneficiary-specific authorization tokens validate each data access.",
+    "Roles are designed using least privilege and need-to-know principles.",
+    "Access is monitored with logs, Splunk and annual reviews.",
+    "Data is protected with encryption, VPN/TLS and automated session timeout."
+  ],
+  "residual_concerns": [
+    "Third-party applications are outside the CMS security boundary even though they are authorized by beneficiaries.",
+    "Authorization, revocation, and minimum-necessary access depend on interactions across CMS systems and third-party applications outside the CMS security boundary."
+  ]
+}

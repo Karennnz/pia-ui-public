@@ -1,0 +1,13 @@
+{
+  "doc_id": "PIA-PILOT-007",
+  "title": "Benefits Financial Management System (BFMS)",
+  "institution": "OPM",
+  "repository_url": "https://www.opm.gov/information-management/privacy-policy/#url=PIAs",
+  "document_url": "https://www.opm.gov/privacy/privacy-policy/bfms-pia.pdf",
+  "system_name": "Benefits Financial Management System (BFMS)",
+  "annotation_status": "pilot_v0_grounded",
+  "hero_role": "cross-template",
+  "use_for_privacy_map": true,
+  "use_for_hidden_risk": false,
+  "is_limitation_case": false
+}

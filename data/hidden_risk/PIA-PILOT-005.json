@@ -1,0 +1,256 @@
+{
+  "doc_id": "PIA-PILOT-005",
+  "model": "gpt-5.2",
+  "prompt_condition": "P3_decision_tree_taxonomy",
+  "document_summary": "PIA for CFPB’s Consumer Response System (CRS) v2 (Aug 2024), a Salesforce-based case management system and set of portals used to collect, manage, route, and respond to consumer complaints about financial products/services. Consumers submit complaints via web portal (Consumer Portal), phone, mail (scanned and entered), or referrals (e.g., Congress, White House, other agencies). CRS routes complaints (including documents/PII) to companies via a secure Company Portal and shares complaint information (including PII) with authorized federal/state/local agencies via a secure Government Portal, which is integrated with an analytics toolkit (Complaint Explorer) that supports searching, analysis, and exporting/downloading complaint data. De-identified complaint data (and optionally, scrubbed narratives) may be published in a public Consumer Complaint Database with consumer opt-in.",
+  "decision_tree_summary": {
+    "1_data_collected": [
+      "Consumer account PII: first/last name, email address, telephone number; plus mailing address during complaint submission.",
+      "Portal user (company/government/congressional) account PII: first/last name, business mailing address, business email, business phone, title, company/agency/office name.",
+      "Complaint content: product/issue type, company name, narrative description of events and desired resolution; supporting documentation uploads.",
+      "Optional/supplemental PII: account/loan identifiers (including last four digits of SSN), transaction details/receipts, demographic/biographic info (e.g., age/race, servicemember status, household size/income, inmate number), information about company employees.",
+      "Call monitoring/recording for quality assurance (phone channel)."
+    ],
+    "2_who_it_is_about": [
+      "Consumers submitting complaints/inquiries/feedback (including optional demographics).",
+      "Portal users (company, government, congressional users).",
+      "Potentially company employees referenced in complaints or company responses."
+    ],
+    "3_how_collected": [
+      "Direct web submission via Consumer Portal account and complaint form; optional document upload.",
+      "Phone submissions via toll-free number handled by Consumer Resource Center (CRC); calls may be monitored/recorded; Consumer Guides enter data.",
+      "Mail submissions scanned and manually entered by CRC Consumer Guides.",
+      "Third-party referrals (Congressional offices, White House Executive Office, other agencies) with CRC entry into CRS in some instances.",
+      "“Tell Your Story” narrative submissions via separate website or phone (no CRS account required; limited PII optional)."
+    ],
+    "4_internal_access": [
+      "Authorized CFPB personnel (employees and contractors) with a need-to-know; role-based access controls; Consumer Guides have limited access to enter complaint data; privileged access requires PUA requests approved by System Owner."
+    ],
+    "5_external_recipients": [
+      "Companies that are the subject of complaints (via secure Company Portal) receive complaints and any consumer-provided documents including PII.",
+      "Federal/state/local government agencies with relevant authorities (via secure Government Portal; includes Complaint Explorer access) receive complaint information including PII under signed agreements.",
+      "Congressional offices (via secure Congressional Portal) can view complaints they submit and company responses if they provide consumer-signed privacy releases.",
+      "White House Executive Office receives limited complaint status information for White House-referred complaints.",
+      "Courts/parties in litigation/DOJ in proceedings; oversight agencies (OIG/GAO); law enforcement/subpoena responses where permitted.",
+      "Public receives de-identified complaint data via Consumer Complaint Database; narratives only if consumer opts in and after scrubbing."
+    ],
+    "6_uses_actions": [
+      "Account creation/authentication; complaint intake, routing, and response management; consumer communications and automated status updates; verification for status updates via CRC.",
+      "Analytics/research via Complaint Explorer (search/filter/analyze; view narratives and company responses; display by geography/demographics; export/download complaints/attachments for authorized purposes including supervision, enforcement, litigation).",
+      "Operational improvement/quality assurance (e.g., evaluating Consumer Guide performance; call monitoring/recording).",
+      "Statutory reporting to Congress; market monitoring; coordination with other regulators."
+    ],
+    "7_controls_stated": [
+      "Compliance with Privacy Act, Right to Financial Privacy Act, E-Government Act; voluntary adoption of OMB guidance; NIST risk management processes.",
+      "Security/privacy controls: background checks; mandatory security and privacy training; audit logs and reviews; breach response plan; cybersecurity policies; data quality/integrity checks; extract logging; procedures/guidance; role-based access controls; physical security; risk/control assessments; SOC monitoring; ATO for CRS and Complaint Explorer.",
+      "MFA required for Company/Government/Congressional portal users; authenticated access; user attestations and agreements (Government Portal Agreement; log-in attestations).",
+      "Minimization measures: instructions not to include PII in narratives; dedicated fields for minimal PII; Consumer Guides trained to intake minimum PII; restrictions for complaint export through Complaint Explorer; strengthened user agreements for export and secure disposal."
+    ],
+    "8_participation_notice_redress": [
+      "Notice via PIA, SORN (CFPB.005), and Privacy Act Statements during submission; automated prompt about call monitoring/recording; verbal Privacy Act Statement read for phone complaints.",
+      "Consent/opt-in for public narrative publication; ability to withdraw consent by calling CRC (with caveat that previously downloaded public data cannot be recalled).",
+      "Access via Consumer Portal; status updates and ability to update certain info (e.g., address) via CRC; Privacy Act access/amendment requests per 12 C.F.R. 1070.50 et seq."
+    ],
+    "9_retention_disposal": [
+      "Records schedules referenced: N1-587-12-05 and DAA-0587-2021-0002.",
+      "Stated: strengthened user agreements to ensure exported complaint data is securely disposed of when no longer needed for approved business."
+    ],
+    "10_missing_or_underspecified": [
+      "No specific retention periods or disposal procedures described in the visible text (only records schedule identifiers).",
+      "No detailed description of encryption, key management, or specific technical safeguards for data at rest/in transit beyond “secure channels,” MFA, and general controls.",
+      "No detailed description of how de-identification/scrubbing is performed or its effectiveness (only that steps are taken).",
+      "No detailed limits described for what PII is shared with companies/government agencies beyond general statements; unclear whether all attachments are always forwarded and what filtering/redaction occurs, if any.",
+      "No detailed auditing/monitoring specifics for external portal users’ access/export (only general audit logs/reviews and attestations).",
+      "Vendor/third-party platform details are referenced via other PIAs (Salesforce/AWS/Alto/CRC), but not described here."
+    ]
+  },
+  "predicted_risks": [
+    {
+      "risk_category": "data_minimization",
+      "explanation": "The system can collect and store sensitive and potentially excessive PII in free-form narratives and uploaded documents (including account numbers and last four digits of SSN), and also optional demographic/biographic data. Even with instructions not to include PII in narratives, the design allows consumers to submit it, increasing risk of over-collection and downstream exposure when routed/shared/exported.",
+      "evidence_spans": [
+        "“The form instructs the consumer to not provide PII in their narrative description; however, a consumer may provide PII in their narrative…”",
+        "“The documentation that a consumer chooses to upload may contain PII such as… financial account numbers.”",
+        "“The consumer may choose to provide additional PII… (e.g., … last four digits of the SSN)”",
+        "“The consumer also can optionally provide demographic information… such as age or race.”"
+      ],
+      "confidence": 0.74,
+      "status": "predicted"
+    },
+    {
+      "risk_category": "limits_on_sharing",
+      "explanation": "Complaints and any consumer-provided documents (including PII) are routed directly to companies, and complaint information including PII is shared with multiple external entities (government agencies via portal and also via data feeds/APIs; litigation/oversight/law enforcement). The visible text does not specify granular data-scoping rules (what fields/attachments are shared in which scenarios) or redaction steps before sharing with companies/agencies, creating risk of over-sharing.",
+      "evidence_spans": [
+        "“Consumer Response routes the complaint— and any documents the consumer provides, including PII— directly to the company for response.”",
+        "“Consumer Response shares consumer complaint information— including the associated PII— with agencies…”",
+        "“In addition to the Government Portal, Consumer Response also has data feeds and automated programming interfaces (APIs) with government agencies…”",
+        "“Consumer Response may share consumer complaint information… Parties in litigation… Oversight agencies and law enforcement…”"
+      ],
+      "confidence": 0.7,
+      "status": "predicted"
+    },
+    {
+      "risk_category": "security",
+      "explanation": "Broad access pathways (multiple portals, external users, exports/downloads, APIs/data feeds, and manual intake via scanning and entry) increase the attack surface and risk of unauthorized access or disclosure. While many controls are listed, the visible text lacks specifics on technical protections for exports and data transfers (e.g., encryption details), and Complaint Explorer explicitly enables downloading/exporting complaints and attachments.",
+      "evidence_spans": [
+        "“Additionally, the CRS establishes separate portals for authorized external users…”",
+        "“Complaint Explorer… ability to download individual complaints and attachments, and export complaint information…”",
+        "“data feeds and automated programming interfaces (APIs) with government agencies…”",
+        "“Mail submissions are scanned and manually entered into the CRS…”",
+        "Controls list including “Audit logs and reviews… Security Operations Center… Role-Based Access Controls… multi-factor authentication…”"
+      ],
+      "confidence": 0.66,
+      "status": "predicted"
+    },
+    {
+      "risk_category": "retention_disposal",
+      "explanation": "Retention and disposal are referenced only by records schedule identifiers, without stating retention periods, disposal triggers, or how long exports held by external users are retained. The system also notes that public downloads cannot be recalled after narrative publication, indicating persistence outside CFPB control.",
+      "evidence_spans": [
+        "“Records Schedule Submitted to National Archives and Records Administration: N1-587-12-05 and DAA-0587-2021-0002.”",
+        "“strengthened user agreements… securely disposed of when no longer needed for approved business.”",
+        "“data already downloaded by the public cannot be recalled.”"
+      ],
+      "confidence": 0.63,
+      "status": "predicted"
+    },
+    {
+      "risk_category": "third_party_vendor",
+      "explanation": "CRS operates on a vendor-provided Salesforce cloud platform and Complaint Explorer is hosted in an AWS environment; CRC operations involve vendor assistance and contracted Consumer Guides. The visible text references other PIAs for these environments but does not describe vendor-specific privacy/security responsibilities, oversight, or contractual controls within this document, leaving potential vendor risk underspecified here.",
+      "evidence_spans": [
+        "“The CRS is a case management system that operates on the CFPB’s Salesforce environment, a vendor-provided service and cloud platform.”",
+        "“Complaint Explorer is hosted within CFPB’s Amazon Web Services cloud environment.”",
+        "“Consumer Response, with vendor assistance, operates the CRC…”",
+        "“Consumer Guides… are contracted by the CFPB…”"
+      ],
+      "confidence": 0.6,
+      "status": "predicted"
+    },
+    {
+      "risk_category": "openness_transparency",
+      "explanation": "While notice mechanisms are described (PIA, SORN, Privacy Act Statements), the visible text does not clearly explain to consumers the full extent of downstream sharing (e.g., via APIs/data feeds, litigation/oversight disclosures) at the point of collection beyond general notice references, which could reduce transparency depending on what the Privacy Act Statements/SORN contain (not visible here).",
+      "evidence_spans": [
+        "“The CFPB provides notice… through the publication of this PIA, the associated… SORN, and Privacy Act Statements provided during complaint submission.”",
+        "“data feeds and automated programming interfaces (APIs) with government agencies…”",
+        "“Consumer Response may share consumer complaint information… Parties in litigation… Oversight agencies and law enforcement…”"
+      ],
+      "confidence": 0.48,
+      "status": "predicted"
+    }
+  ],
+  "predicted_mitigations": [
+    {
+      "target_risk_category": "data_minimization",
+      "mitigation": "Provide instructions not to include PII in free-form narratives; collect minimal PII in dedicated fields; train intake staff (Consumer Guides) to collect only minimum PII needed.",
+      "evidence_spans": [
+        "“The form instructs the consumer to not provide PII in their narrative description…”",
+        "“only requiring a minimal amount of PII, which is collected in dedicated fields…”",
+        "“Consumer Guides are trained to intake only the minimum PII needed for complaint submission.”"
+      ],
+      "confidence": 0.78,
+      "status": "stated"
+    },
+    {
+      "target_risk_category": "security",
+      "mitigation": "Apply layered administrative and technical controls including background checks, mandatory security/privacy training, audit logs and reviews, breach response plan, SOC monitoring, role-based access controls, MFA for external portals, and ATO for CRS and Complaint Explorer.",
+      "evidence_spans": [
+        "“Personnel Security including background checks; Mandatory… training; Audit logs and reviews; CFPB Privacy Breach Response and Recovery Plan…”",
+        "“Role-Based Access Controls… all authorized users are restricted to the minimum amount of data required…”",
+        "“The CRS requires Company, Government, and Congressional portal users to… use multi-factor authentication for access.”",
+        "“the CFPB has issued an ATO for the CRS and for Complaint Explorer…”"
+      ],
+      "confidence": 0.8,
+      "status": "stated"
+    },
+    {
+      "target_risk_category": "accountability_auditing",
+      "mitigation": "Maintain audit logs/reviews and extract logging; require privileged user agreement (PUA) approvals; require repeated user attestations and agency certifications for Government Portal access to Complaint Explorer.",
+      "evidence_spans": [
+        "“Audit logs and reviews; … Extract logging”",
+        "“CFPB staff and contractors must submit privileged user agreement (PUA) requests, which are approved by the System Owner…”",
+        "“All users individually attest that they agree with CFPB requirements to safeguard PII each time they log in…”",
+        "“authorized representatives certify… users will follow the rules of behavior…”"
+      ],
+      "confidence": 0.73,
+      "status": "stated"
+    },
+    {
+      "target_risk_category": "limits_on_use",
+      "mitigation": "Limit access to personnel with a need-to-know and restrict users to the minimum data required for assigned responsibilities; restrict complaint export through Complaint Explorer to minimize data leaving CRS and require authorized need.",
+      "evidence_spans": [
+        "“The CFPB provides limited access to authorized personnel… who have a need to know…”",
+        "“all authorized users are restricted to the minimum amount of data required…”",
+        "“established restrictions for complaint export through Complaint Explorer to limit the amount of complaint data that leaves the CRS…”",
+        "“strengthened user agreements to ensure that complaint data is only exported when there is an authorized need…”"
+      ],
+      "confidence": 0.72,
+      "status": "stated"
+    },
+    {
+      "target_risk_category": "individual_participation",
+      "mitigation": "Provide notice via PIA/SORN/Privacy Act Statements; provide consumer access via Consumer Portal and CRC; allow opt-in consent and withdrawal for public narrative publication; allow Privacy Act access/amendment requests.",
+      "evidence_spans": [
+        "“notice… through the publication of this PIA… SORN… and Privacy Act Statements…”",
+        "“Consumers may access their complaint information through the Consumer Portal…”",
+        "“option to consent and opt-in to the publication of their narrative… Consumers can withdraw consent…”",
+        "“request access and amendment… in accordance with the Privacy Act…”"
+      ],
+      "confidence": 0.77,
+      "status": "stated"
+    },
+    {
+      "target_risk_category": "limits_on_sharing",
+      "mitigation": "Use secure portals/channels and data sharing agreements for government partners; limit company access to complaints about their company; require privacy releases for congressional sharing; publish only de-identified data publicly and publish narratives only with opt-in and scrubbing.",
+      "evidence_spans": [
+        "“Each government agency with a signed data access agreement receives secure access.”",
+        "“Consumer Response only shares that information through secure channels in processes governed by data sharing agreements.”",
+        "“Authorized company users can only access complaints about their company…”",
+        "“Congressional… if they provide consumer-signed privacy releases.”",
+        "“de-identified… Consumer Complaint Database… A narrative is only published if the consumer opts to share it publicly and after… remove personal information.”"
+      ],
+      "confidence": 0.7,
+      "status": "stated"
+    },
+    {
+      "target_risk_category": "retention_disposal",
+      "mitigation": "Reference NARA records schedules for retention governance and require secure disposal of exported complaint data when no longer needed for approved business via strengthened user agreements.",
+      "evidence_spans": [
+        "“Records Schedule Submitted to National Archives and Records Administration: N1-587-12-05 and DAA-0587-2021-0002.”",
+        "“strengthened user agreements… securely disposed of when no longer needed for approved business.”"
+      ],
+      "confidence": 0.6,
+      "status": "stated"
+    }
+  ],
+  "major_uncertainties": [
+    "What are the specific retention periods and disposal procedures for CRS records under N1-587-12-05 and DAA-0587-2021-0002 (and for call recordings, scanned mail images, and uploaded attachments)?",
+    "What exact data elements and attachments are shared with companies and government agencies in different workflows, and are any redaction/filtering steps applied before external sharing (beyond public narrative scrubbing)?",
+    "What technical safeguards protect data in transit and at rest (e.g., encryption standards) for portals, APIs/data feeds, exports, and downloaded files?",
+    "What monitoring/auditing is performed specifically for external portal users’ access, downloads, and exports (frequency, alerting, anomaly detection), and what enforcement exists for violations?",
+    "How is de-identification/scrubbing of narratives performed, what fields are removed, and what residual re-identification risk remains (especially given inclusion of geography/demographics in analytics)?",
+    "What vendor/contractual controls and oversight apply to Salesforce/AWS hosting and CRC vendor assistance within the scope of this system (beyond references to other PIAs)?"
+  ],
+  "official_hidden_risks": [
+    "Security",
+    "Awareness and Training",
+    "Accountability and Auditing",
+    "Data Minimization",
+    "Limits on Uses and Sharing of Information"
+  ],
+  "comparison_summary": {
+    "matched": [
+      "Data Minimization",
+      "Limits on Uses and Sharing of Information",
+      "Security"
+    ],
+    "missed": [
+      "Accountability and Auditing",
+      "Awareness and Training"
+    ],
+    "unsupported": [
+      "openness_transparency",
+      "retention_disposal",
+      "third_party_vendor"
+    ]
+  },
+  "is_limitation_case": false
+}

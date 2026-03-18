@@ -1,0 +1,53 @@
+{
+  "system_name": "Qualtrics",
+  "system_purpose": "Use Qualtrics as enterprise survey software to generate and manage web-based surveys and to track, manage, and report on survey results.",
+  "data_subjects": [
+    "survey participants",
+    "web visitors who take surveys",
+    "Bureau employees in some collections"
+  ],
+  "internal_actors": [],
+  "external_actors": [
+    "third parties receiving anonymized survey responses",
+    "authorized Bureau offices/users"
+  ],
+  "data_categories": [
+    "names",
+    "basic contact information",
+    "work-related contact information",
+    "demographic range",
+    "affiliation to certain population groups",
+    "survey responses",
+    "website feedback metrics",
+    "embedded data such as page URL, referrer, search term, cookie value"
+  ],
+  "sensitive_data_present": "unclear",
+  "data_sources": [],
+  "sharing_present": "yes",
+  "sharing_recipients": [
+    "third parties receiving anonymized survey responses",
+    "authorized Bureau offices/users"
+  ],
+  "retention_present": "unclear",
+  "retention_text": "The Bureau uses the following technical and administrative controls to secure the data and create accountability for the Bureau's appropriate collection, use, disclosure, and retention of the information processed through the Qualtrics tool ...",
+  "safeguards": [
+    "Restrict access to users with a need to know and role-based permissions.",
+    "Use single sign-on and administrator-controlled account provisioning.",
+    "Keep many website-feedback features disabled by default unless internally approved."
+  ],
+  "notice_consent_redress": [],
+  "legal_authority": [
+    "Sections 1011, 1012, and 1021 of the Dodd-Frank Act",
+    "No SORN applies to Qualtrics as a tool; collection-specific PIAs/SORNs may apply to underlying collections"
+  ],
+  "governance_roles": [],
+  "stated_privacy_risks": [
+    "Limits on uses and sharing of information"
+  ],
+  "stated_mitigations": [
+    "Restrict access to users with a need to know and role-based permissions.",
+    "Use single sign-on and administrator-controlled account provisioning.",
+    "Keep many website-feedback features disabled by default unless internally approved."
+  ],
+  "residual_concerns": []
+}

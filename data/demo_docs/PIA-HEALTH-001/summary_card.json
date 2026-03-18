@@ -1,0 +1,5 @@
+{
+  "doc_id": "PIA-HEALTH-001",
+  "hero_role": "healthcare",
+  "summary": "This PIA describes the Blue Button API, which allows Medicare beneficiaries to authorize third-party applications to access claims data through a FHIR-based API, with consent, revocation, and security controls described by CMS."
+}

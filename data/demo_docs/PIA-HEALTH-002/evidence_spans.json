@@ -1,0 +1,142 @@
+{
+  "system_purpose": [
+    {
+      "page": 1,
+      "quote": "CMS will use Facebook Ads to deploy digital display ads and video ads across the Facebook platform to consumers."
+    },
+    {
+      "page": 1,
+      "quote": "Facebook Ads will then provide CMS with summary-level conversion tracking reports that contain no personal information about consumers."
+    }
+  ],
+  "data_subjects": [
+    {
+      "page": 1,
+      "quote": "Facebook visitors, even if not registered with Facebook, will see advertising on the Facebook platform ... registered users may see ads that are targeted to them based, in part, on information these users have shared through their Facebook profile."
+    }
+  ],
+  "data_categories": [
+    {
+      "page": 1,
+      "quote": "Facebook Ads places a cookie or pixel (also known as a web beacon) for conversion tracking on certain pages of a CMS website."
+    },
+    {
+      "page": 1,
+      "quote": "CMS receives aggregated performance data in the form of statistical reports, including reports on clicks, views, and impressions of CMS digital advertising."
+    }
+  ],
+  "data_sources": [
+    {
+      "page": 1,
+      "quote": "registered users may see ads that are targeted to them based, in part, on information these users have shared through their Facebook profile."
+    },
+    {
+      "page": 1,
+      "quote": "Visitors not registered with Facebook may see ads based on different criteria, such as websites they have previously visited or the specific page they are looking at on Facebook."
+    },
+    {
+      "page": 1,
+      "quote": "CMS will also use Facebook Ads for retargeting, an advertising technique used by online advertisers to present ads to users who have previously visited a particular site."
+    }
+  ],
+  "sharing_present": [
+    {
+      "page": 1,
+      "quote": "Facebook Ads places a cookie or pixel ... on certain pages of a CMS website. Conversion tracking allows Facebook Ads to measure the performance of CMS advertisements based on consumer activity and to report the ad performance to CMS."
+    }
+  ],
+  "sharing_recipients": [
+    {
+      "page": 1,
+      "quote": "Facebook Ads will then provide CMS with summary-level conversion tracking reports that contain no personal information about consumers."
+    }
+  ],
+  "retention_present": [
+    {
+      "page": 1,
+      "quote": "Persistent cookies will be stored on the user’s computer for up to 90 days, unless removed by the user."
+    }
+  ],
+  "retention_text": [
+    {
+      "page": 1,
+      "quote": "Persistent cookies will be stored on the user’s computer for up to 90 days, unless removed by the user."
+    }
+  ],
+  "safeguards": [
+    {
+      "page": 1,
+      "quote": "Tealium iQ Privacy Manager offers the ability to opt out of persistent cookies."
+    },
+    {
+      "page": 1,
+      "quote": "CMS includes the Digital Advertising Alliance AdChoices icon on all targeted digital advertising."
+    },
+    {
+      "page": 1,
+      "quote": "CMS receives aggregated performance data in the form of statistical reports, including reports on clicks, views, and impressions of CMS digital advertising."
+    },
+    {
+      "page": 1,
+      "quote": "CMS will conduct a periodic review of Facebook's privacy practices to ensure Facebook's policies continue to align with agency objectives and privacy policies."
+    }
+  ],
+  "notice_consent_redress": [
+    {
+      "page": 1,
+      "quote": "CMS websites and Facebook provide users information about the use of persistent cookies and related technologies, what data is collected, and the data gathering choices."
+    },
+    {
+      "page": 1,
+      "quote": "Users may also disable cookies through their web browser. Facebook also offers users the ability to opt-out of having Facebook advertising cookies related to CMS websites on its own website."
+    },
+    {
+      "page": 1,
+      "quote": "If consumers do not want to interact with advertisements from Facebook Ads, consumers can learn about CMS campaigns through other advertising channels such as TV, radio, CMS websites, and events."
+    }
+  ],
+  "legal_authority": [
+    {
+      "page": 1,
+      "quote": "The Office of Management and Budget Memorandum 10-23 ... requires that federal agencies assess their uses of third-party Websites and applications to ensure that the uses protect privacy."
+    }
+  ],
+  "stated_privacy_risks": [
+    {
+      "page": 1,
+      "quote": "Potential Risk: The use of cookies, pixels (web beacons) generally presents the risk that an application could collect information about a user’s activity on the Internet for purposes the user did not intend."
+    },
+    {
+      "page": 1,
+      "quote": "Potential Risk: Facebook Ads targets consumers based on information voluntarily provided within the user’s registered profiles ... The resulting combined information could be viewed by some consumers as revealing patterns in behavior that the user may consider to be sensitive."
+    },
+    {
+      "page": 1,
+      "quote": "Potential Risk: Facebook’s access to PII and non-PII data about registered Facebook users presents the risk that CMS site visitors who are also registered Facebook users could be identified."
+    }
+  ],
+  "stated_mitigations": [
+    {
+      "page": 1,
+      "quote": "Mitigation: CMS websites and Facebook provide users information about the use of persistent cookies and related technologies ... including choices related to behaviorally targeted advertising."
+    },
+    {
+      "page": 1,
+      "quote": "Mitigation: CMS includes the Digital Advertising Alliance AdChoices icon on all targeted digital advertising. The AdChoices icon is an industry standard tool that allows users to opt out of being tracked for advertising purposes."
+    },
+    {
+      "page": 1,
+      "quote": "Mitigation: CMS does not receive any personally identifiable information from Facebook Ads. CMS receives aggregated performance data in the form of statistical reports."
+    },
+    {
+      "page": 1,
+      "quote": "CMS will conduct a periodic review of Facebook's privacy practices to ensure Facebook's policies continue to align with agency objectives and privacy policies and do not present unreasonable or unknown risks to consumer privacy."
+    }
+  ],
+  "residual_concerns": [
+    {
+      "page": 1,
+      "quote": "The resulting combined information could be viewed by some consumers as revealing patterns in behavior that the user may consider to be sensitive."
+    }
+  ]
+}

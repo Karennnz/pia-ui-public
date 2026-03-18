@@ -1,0 +1,74 @@
+{
+  "system_name": "CMS Facebook Ads TPWA",
+  "system_purpose": "Deploy CMS digital display and video ads on Facebook and measure outreach performance through conversion tracking and summary-level reports.",
+  "data_subjects": [
+    "CMS website visitors",
+    "Facebook users who may see CMS ads",
+    "healthcare-oriented audiences reached through CMS, Medicare, Medicaid and HealthCare.gov properties"
+  ],
+  "internal_actors": [
+    "CMS communications and web teams",
+    "CMS managers and designated federal staff",
+    "authorized contractors supporting ad performance analysis"
+  ],
+  "external_actors": [
+    "Facebook Ads platform",
+    "Facebook profile and advertising ecosystem",
+    "users' browsers and devices via cookies, pixels and web beacons"
+  ],
+  "data_categories": [
+    "summary-level conversion tracking reports",
+    "cookie and pixel-based browsing signals",
+    "ad clicks, views and impressions",
+    "profile-derived targeting information held by Facebook",
+    "behavioral signals based on prior site visits"
+  ],
+  "sensitive_data_present": "unclear",
+  "data_sources": [
+    "Facebook profile information",
+    "CMS website visits and prior browsing behavior",
+    "cookies, pixels and web beacons used for ad targeting and conversion tracking"
+  ],
+  "sharing_present": "yes",
+  "sharing_recipients": [
+    "Facebook platform for targeting and delivery",
+    "CMS receives only aggregated performance reports rather than direct PII"
+  ],
+  "retention_present": "yes",
+  "retention_text": "Persistent cookies may remain on a user device for up to 90 days unless removed by the user; CMS itself does not maintain Facebook Ads PII.",
+  "safeguards": [
+    "CMS receives only aggregated performance reports and no direct PII from Facebook Ads.",
+    "Tealium iQ Privacy Manager offers opt-out of persistent cookies where available.",
+    "CMS includes the Digital Advertising Alliance AdChoices icon on targeted ads.",
+    "Users can opt out through browser controls and Facebook's own opt-out mechanisms.",
+    "CMS periodically reviews Facebook privacy practices and provides website and linking-policy notices."
+  ],
+  "notice_consent_redress": [
+    "CMS privacy policies and linking policies provide notice about third-party advertising and social media tools.",
+    "Users can opt out of cookie-based tracking through Tealium settings, browser controls, and Facebook opt-out settings.",
+    "The use of Facebook Ads is framed as optional because consumers can obtain comparable information through non-Facebook channels."
+  ],
+  "legal_authority": [
+    "OMB M-10-23 style TPWA privacy governance and HHS/CMS TPWA assessment requirements referenced in the PIA"
+  ],
+  "governance_roles": [
+    "CMS web teams",
+    "CMS communications teams",
+    "platform provider Facebook"
+  ],
+  "stated_privacy_risks": [
+    "Persistent tracking technologies may collect information for purposes users did not intend.",
+    "Behaviorally targeted advertising may rely on information users consider sensitive.",
+    "Facebook profile and browsing data may enable identification of CMS site visitors who are also Facebook users."
+  ],
+  "stated_mitigations": [
+    "Provide notice about persistent cookies, tracking technologies and third-party privacy practices.",
+    "Offer opt-out controls through Tealium, browser settings, AdChoices and Facebook tools.",
+    "Limit CMS receipt to aggregated performance reports rather than direct PII.",
+    "Review Facebook privacy practices periodically to ensure alignment with agency privacy objectives."
+  ],
+  "residual_concerns": [
+    "Facebook's advertising ecosystem can still build sensitive behavioral inferences even when CMS does not directly receive PII.",
+    "The document highlights explicit privacy concerns around tracking, targeting, and the possibility of identifying CMS site visitors who also use Facebook."
+  ]
+}

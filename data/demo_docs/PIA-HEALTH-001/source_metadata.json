@@ -1,0 +1,13 @@
+{
+  "doc_id": "PIA-HEALTH-001",
+  "title": "Blue Button API on Fast Healthcare Interoperability Resources",
+  "institution": "CMS / HHS",
+  "repository_url": "https://www.hhs.gov/pia/index.html",
+  "document_url": "/source_pdfs/PIA-HEALTH-001.pdf",
+  "system_name": "Blue Button API on Fast Healthcare Interoperability Resources",
+  "annotation_status": "hand_curated_healthcare_v1",
+  "hero_role": "healthcare",
+  "use_for_privacy_map": true,
+  "use_for_hidden_risk": false,
+  "is_limitation_case": false
+}

@@ -1,0 +1,320 @@
+{
+  "doc_id": "PIA-PILOT-001",
+  "model": "gpt-5.2",
+  "prompt_condition": "P3_decision_tree_taxonomy",
+  "document_summary": "PIA (Oct 28, 2016) describing the CFPB’s use of multiple third-party social media platforms (e.g., Facebook, Twitter, LinkedIn, YouTube, Yelp, Flickr) to engage the public and increase operational transparency. It states CFPB generally does not collect PII via social media, but may collect limited PII (e.g., usernames) in rare cases to respond to questions/complaints; it also uses aggregated/de-identified analytics and may use third parties to analyze aggregate information. The PIA describes notice mechanisms (redirect pop-up, comment/moderation policy, branding), references coverage under SORN CFPB.006, and lists controls such as audit logs, training, incident response, cybersecurity policies, and records schedules/retention approach pending NARA approval.",
+  "decision_tree_summary": {
+    "1_data_collected": {
+      "summary": "Typically aggregate/de-identified information; in rare cases direct identifying PII such as usernames and potentially other PII consumers choose to share (examples of PII listed include name, username, email, IP address, geographic and demographic information). CFPB may also capture comments in screenshots but states it redacts/blocks personal information before storing/sharing.",
+      "evidence_spans": [
+        "“The CFPB may collect or use a limited amount of Personally Identifiable Information (“PII”) when using social media…”",
+        "“PII is any information that can be used to distinguish or trace an individual’s identity such as name, username, email address, Internet Protocol (IP) address, geographic information, or demographic information.”",
+        "“Information collected through the Bureau’s use of social media is typically collected as aggregate data…”",
+        "“This collection will include the username of the individual asking the CFPB for information…”",
+        "“CFPB may indirectly collect personal information by printing a screenshot… CFPB redacts or blocks out the personal information from view before storing or sharing the information.”"
+      ]
+    },
+    "2_who_is_it_about": {
+      "summary": "Members of the public/consumers interacting with CFPB social media; also LinkedIn registered participants in a financial education discussion group; potentially commenters on CFPB blog/Facebook page.",
+      "evidence_spans": [
+        "“We encourage consumers to share…”",
+        "“Consumers may interact with the Bureau through social media…”",
+        "“Any registered LinkedIn participants can opt to participate in the LinkedIn discussion groups.”"
+      ]
+    },
+    "3_how_collected": {
+      "summary": "Collected directly through social media platforms (usernames/questions), indirectly via screenshots of posts/comments, and as aggregate data from third parties or via CFPB’s own website; sometimes via third-party providers for aggregate information.",
+      "evidence_spans": [
+        "“We collect direct identifying and aggregate information directly through the platforms…”",
+        "“Information collected… is typically collected as aggregate data from third parties or through the Bureau’s own website.”",
+        "“When the Bureau receives a question, CFPB will copy and paste the question into an email and send it internally…”",
+        "“CFPB may indirectly collect personal information by printing a screenshot…”"
+      ]
+    },
+    "4_internal_access": {
+      "summary": "Questions/usernames may be emailed internally only to the appropriate CFPB point of contact; social media content goes through a review and clearance process overseen/approved by the Executive Secretary. Specific roles/teams with access are not fully enumerated.",
+      "evidence_spans": [
+        "“send it internally only to the appropriate CFPB point of contact to address.”",
+        "“The content that is made available by the Bureau on social media goes through a review and clearance process that is overseen and approved by the Executive Secretary.”"
+      ]
+    },
+    "5_external_recipients": {
+      "summary": "Public visibility is inherent on social media; third-party platforms collect/store data under their own policies; CFPB may share information per Routine Uses in SORN CFPB.006; CFPB may use third parties to analyze aggregate information.",
+      "evidence_spans": [
+        "“Because social media is inherently public, the information consumers share… will be visible to the public.”",
+        "“Social media platforms are generally controlled and operated by non-government third parties.”",
+        "“CFPB does not control or guarantee the security or privacy of its social media accounts, nor does the site control the PII that is collected or stored on them.”",
+        "“Where applicable, the CFPB may share information as outlined in the Routine Uses of the relevant SORN, CFPB.006…”",
+        "“The CFPB may use third-party(ies) to analyze aggregrate information from social media.”"
+      ]
+    },
+    "6_uses_actions": {
+      "summary": "Engagement and transparency; respond to questions/complaints (copy/paste into internal email; respond back in the originating channel); trend/aggregate analysis to inform CFPB products/services; monitoring/moderation for standards violations; redaction of PII in screenshots before storage/sharing.",
+      "evidence_spans": [
+        "“Engage the public in CFPB’s mission and its work”",
+        "“Increase operational transparency”",
+        "“primary purpose is to respond to questions or complaints that we receive.”",
+        "“copy and paste the question into an email…”",
+        "“From time to time, the CFPB may assess trends… by collecting de-identified or aggregated information…”",
+        "“including monitoring comments for posts in violations of these standards.”",
+        "“CFPB redacts or blocks out the personal information from view before storing or sharing the information.”"
+      ]
+    },
+    "7_controls_stated": {
+      "summary": "Standard CFPB privacy protections/security controls; pop-up redirect notice; comment/moderation policy; branding; guidance to consumers not to send personal info via social media; staff guidance not to collect/enter PII into CFPB systems; federal-compatible Terms of Service; review of third-party privacy policies; annual review of website privacy policy; procedures for sharing; review/clearance process; Information Governance Policy; audit logs/reviews; privacy training; incident response plan with contractual obligations for third parties; cybersecurity policies; NIST risk management processes; records schedules/retention approach pending NARA approval.",
+      "evidence_spans": [
+        "“Yes, all standard CFPB privacy protections and security controls apply.”",
+        "“The Bureau provides a “pop-up” alert that notifies consumers that they are being re-directed to a third-party website…”",
+        "“ConsumerFinance.gov includes a comment and moderation page…”",
+        "“appropriate branding… adding the agency’s logo…”",
+        "“provided guidance to consumers indicating that personal information should not be sent… through social media…”",
+        "“provided guidance to its staff to not collect PII from social media interactions and not enter it into the Bureau’s systems.”",
+        "“uses the federal-compatible Terms of Service agreements…”",
+        "“Before using any third-party websites… the CFPB examines the third party’s privacy policy…”",
+        "“performs an annual review of the Bureau’s website privacy policy…”",
+        "“review and clearance process… overseen and approved by the Executive Secretary.”",
+        "“Audit Logs and Reviews”",
+        "“CFPB Personnel Privacy Training…”",
+        "“CFPB Privacy Incident Response and Recovery Plan and contractual obligations for third parties…”",
+        "“Compliance with CFPB cybersecurity policy and procedures”",
+        "“Records Schedule Submitted to/Approved by National Archives and Records Administration (NARA)… manage… as permanent records until NARA approves…”"
+      ]
+    },
+    "8_participation_notice_redress": {
+      "summary": "Notice via pop-up redirect and privacy section in comment/moderation page; consent/notice via platform-specific policies; ability to request access/amendment under Privacy Act/CFPB regulations; however, CFPB notes limitations in removing/correcting information on social media platforms and inability to control/delete information posted.",
+      "evidence_spans": [
+        "“pop-up… clarifies that the new website may have different privacy policies…”",
+        "“includes a section on privacy that informs the public that information posted… will be visible to the general public.”",
+        "“Appropriate opportunities for notice, consent, access, and redress.”",
+        "“Finally, the CFPB gives individuals the ability to request access and amendment… in accordance with the Privacy Act…”",
+        "“the Bureau cannot control the information posted to its social media platforms, including deleting information.”"
+      ]
+    },
+    "9_retention_disposal": {
+      "summary": "Records managed as permanent until NARA approves CFPB records disposition schedule; then disposed per schedule; general records schedule items disposed per applicable schedule. Specific retention periods for social media-derived emails/screenshots/analytics are not detailed in the visible text.",
+      "evidence_spans": [
+        "“The CFPB will manage computer and paper records as permanent records until NARA approves the CFPB’s records disposition schedule…”",
+        "“Records that fall under a general records schedule will be disposed of according to the applicable schedule.”"
+      ]
+    },
+    "10_missing_or_underspecified": {
+      "summary": "Key specifics are not fully described in the visible text: which third-party analytics providers are used; what exact aggregate fields/metrics are collected; whether IP/geolocation/demographics are actually collected by CFPB vs only defined as possible PII; detailed internal access controls/roles; whether copied questions/usernames in internal email are retained and for how long; how redaction is verified; details of sharing under SORN routine uses as applied to social media interactions; security measures for internal handling of copied content beyond general controls.",
+      "evidence_spans": [
+        "“The CFPB may use third-party(ies) to analyze aggregrate information from social media.”",
+        "“We collect direct identifying and aggregate information directly through the platforms…”",
+        "“When the Bureau receives a question, CFPB will copy and paste the question into an email…”",
+        "“CFPB redacts or blocks out the personal information… before storing or sharing…”",
+        "“Where applicable, the CFPB may share information as outlined in the Routine Uses…”"
+      ]
+    }
+  },
+  "predicted_risks": [
+    {
+      "risk_category": "third_party_vendor",
+      "explanation": "Use of non-government social media platforms and third-party analytics creates privacy risk because those third parties control/operate the platforms and their own collection/storage practices; CFPB explicitly states it cannot control or guarantee the security/privacy of its social media accounts and that visitors are subject to platform policies. The PIA also notes third parties may analyze aggregate information, but does not specify vendors or contractual/privacy constraints beyond general compliance requirements.",
+      "evidence_spans": [
+        "“Social media platforms are generally controlled and operated by non-government third parties.”",
+        "“CFPB does not control or guarantee the security or privacy of its social media accounts, nor does the site control the PII that is collected or stored on them.”",
+        "“visitors are subject to the policies of these websites and platforms.”",
+        "“The CFPB may use third-party(ies) to analyze aggregrate information from social media.”"
+      ],
+      "confidence": 0.78,
+      "status": "predicted"
+    },
+    {
+      "risk_category": "individual_participation",
+      "explanation": "Individuals may have limited ability to remove or correct information posted in social media contexts because CFPB cannot control or delete information posted to its social media platforms. While Privacy Act access/amendment is mentioned, the practical ability to correct/remove content on third-party platforms remains constrained.",
+      "evidence_spans": [
+        "“There is a risk associated with Individual Participation and the Bureau’s limitations on the ability to remove or correct information.”",
+        "“the Bureau cannot control the information posted to its social media platforms, including deleting information.”",
+        "“Finally, the CFPB gives individuals the ability to request access and amendment… in accordance with the Privacy Act…”"
+      ],
+      "confidence": 0.86,
+      "status": "predicted"
+    },
+    {
+      "risk_category": "openness_transparency",
+      "explanation": "Despite stated notices, there remains a risk that users may not fully understand what information is collected/used by CFPB versus by the platforms, especially given that platforms have different privacy policies and CFPB sometimes collects direct identifying information (e.g., usernames) and uses third-party aggregate analytics. The visible text does not fully specify what aggregate data elements are collected or which third parties perform analytics, which can reduce transparency.",
+      "evidence_spans": [
+        "“The pop-up includes language that clarifies that the new website may have different privacy policies…”",
+        "“The CFPB may collect or use a limited amount of… PII…”",
+        "“We collect direct identifying and aggregate information directly through the platforms…”",
+        "“The CFPB may use third-party(ies) to analyze aggregrate information…”"
+      ],
+      "confidence": 0.62,
+      "status": "predicted"
+    },
+    {
+      "risk_category": "data_minimization",
+      "explanation": "Although CFPB states it typically does not collect identifying information and provides guidance to staff/consumers, the process of copying/pasting questions (including usernames) into internal email and the possibility of capturing comments in screenshots could lead to collection beyond what is necessary if not tightly scoped. The visible text does not specify minimization steps for internal emails (e.g., stripping usernames when not needed) or how often screenshots are taken and retained.",
+      "evidence_spans": [
+        "“When the Bureau receives a question, CFPB will copy and paste the question into an email…”",
+        "“This collection will include the username…”",
+        "“CFPB may indirectly collect personal information by printing a screenshot…”",
+        "“To reduce the risk of overcollection, the CFPB typically does not collect identifying information…”"
+      ],
+      "confidence": 0.6,
+      "status": "predicted"
+    },
+    {
+      "risk_category": "retention_disposal",
+      "explanation": "Retention is described at a high level (records treated as permanent until NARA approves a disposition schedule), but the visible text does not provide specific retention periods or disposal procedures for social-media-derived artifacts (e.g., internal emails created by copy/paste, redacted screenshots, aggregate analytics outputs). This creates risk of retaining information longer than necessary or inconsistent retention across artifacts.",
+      "evidence_spans": [
+        "“The CFPB will manage computer and paper records as permanent records until NARA approves…”",
+        "“When the Bureau receives a question, CFPB will copy and paste the question into an email…”",
+        "“CFPB may indirectly collect personal information by printing a screenshot…”"
+      ],
+      "confidence": 0.67,
+      "status": "predicted"
+    },
+    {
+      "risk_category": "security",
+      "explanation": "CFPB explicitly states it cannot control or guarantee the security or privacy of its social media accounts and that PII collected/stored on those platforms is outside CFPB control. Even with internal controls, reliance on third-party platform security introduces residual risk.",
+      "evidence_spans": [
+        "“CFPB does not control or guarantee the security or privacy of its social media accounts, nor does the site control the PII that is collected or stored on them.”",
+        "“CFPB will make every attempt possible to protect visitors’ identities and personal information; however, visitors are subject to the policies of these websites and platforms.”"
+      ],
+      "confidence": 0.74,
+      "status": "predicted"
+    }
+  ],
+  "predicted_mitigations": [
+    {
+      "target_risk_category": "openness_transparency",
+      "mitigation": "Provide clear notice when redirecting to third-party sites and explain that third-party privacy policies may differ; maintain comment/moderation pages with privacy statements; use branding to distinguish official CFPB accounts.",
+      "evidence_spans": [
+        "“The Bureau provides a “pop-up” alert… re-directed to a third-party website…”",
+        "“The pop-up includes language that clarifies that the new website may have different privacy policies…”",
+        "“includes a section on privacy that informs the public that information posted… will be visible to the general public.”",
+        "“appropriate branding… adding the agency’s logo to all social media platforms…”"
+      ],
+      "confidence": 0.83,
+      "status": "stated"
+    },
+    {
+      "target_risk_category": "data_minimization",
+      "mitigation": "Typically avoid collecting identifying information; use stripped/de-identified data for aggregate analysis; advise consumers not to send personal information via social media and to use secure channels; instruct staff not to collect PII from social media interactions or enter it into CFPB systems; do not collect audience responses to general questions (leave on platform).",
+      "evidence_spans": [
+        "“To reduce the risk of overcollection, the CFPB typically does not collect identifying information, or it collects information that has been stripped of direct identifying PII…”",
+        "“provided guidance to consumers indicating that personal information should not be sent… through social media, but should instead be transmitted through one of our secure communication channels.”",
+        "“provided guidance to its staff to not collect PII from social media interactions and not enter it into the Bureau’s systems.”",
+        "“The data that is posted by the audience will not be collected by CFPB and will remain on the social media tool.”"
+      ],
+      "confidence": 0.84,
+      "status": "stated"
+    },
+    {
+      "target_risk_category": "individual_participation",
+      "mitigation": "Offer Privacy Act access and amendment processes via CFPB regulations, while acknowledging limits on deletion/correction on social media platforms; apply comment policy and monitor for violations of platform standards.",
+      "evidence_spans": [
+        "“Finally, the CFPB gives individuals the ability to request access and amendment… in accordance with the Privacy Act…”",
+        "“the Bureau cannot control the information posted… including deleting information.”",
+        "“Participation… are covered by our comment policy…”",
+        "“including monitoring comments for posts in violations of these standards.”"
+      ],
+      "confidence": 0.72,
+      "status": "stated"
+    },
+    {
+      "target_risk_category": "security",
+      "mitigation": "Use federal-compatible Terms of Service; comply with security/privacy/accessibility/records/ethics requirements; review third-party privacy policies before use; implement internal controls including cybersecurity policies, incident response plan (with contractual obligations for third parties), audit logs/reviews, and privacy training.",
+      "evidence_spans": [
+        "“The CFPB uses the federal-compatible Terms of Service agreements…”",
+        "“Before using any third-party websites… the CFPB examines the third party’s privacy policy…”",
+        "“Compliance with CFPB cybersecurity policy and procedures”",
+        "“CFPB Privacy Incident Response and Recovery Plan and contractual obligations for third parties…”",
+        "“Audit Logs and Reviews”",
+        "“CFPB Personnel Privacy Training…”"
+      ],
+      "confidence": 0.8,
+      "status": "stated"
+    },
+    {
+      "target_risk_category": "accountability_auditing",
+      "mitigation": "Conduct annual review of website privacy policy; establish procedures for sharing information via social media; require review/clearance of social media content overseen/approved by Executive Secretary; govern collection under Information Governance Policy; maintain audit logs and reviews and training.",
+      "evidence_spans": [
+        "“performs an annual review of the Bureau’s website privacy policy…”",
+        "“has established procedures for sharing information with the public through social media.”",
+        "“review and clearance process… overseen and approved by the Executive Secretary.”",
+        "“The collection of personal information from social media is governed by the Bureau’s Information Governance Policy.”",
+        "“Audit Logs and Reviews”"
+      ],
+      "confidence": 0.82,
+      "status": "stated"
+    },
+    {
+      "target_risk_category": "retention_disposal",
+      "mitigation": "Apply NARA-related records management approach: manage records as permanent until NARA approves disposition schedule; then dispose per approved schedule; dispose general records per applicable schedules.",
+      "evidence_spans": [
+        "“The CFPB will manage computer and paper records as permanent records until NARA approves…”",
+        "“at which time, the CFPB will dispose of such filed in accordance with the schedule.”",
+        "“Records that fall under a general records schedule will be disposed of according to the applicable schedule.”"
+      ],
+      "confidence": 0.7,
+      "status": "stated"
+    }
+  ],
+  "major_uncertainties": [
+    {
+      "uncertainty": "What specific aggregate data elements/metrics are collected from each platform (and whether CFPB receives IP address, geolocation, demographics, etc., versus those being only examples of PII).",
+      "evidence_spans": [
+        "“PII is any information… such as… IP address, geographic information, or demographic information.”",
+        "“We collect direct identifying and aggregate information directly through the platforms…”"
+      ],
+      "reviewer_question": "For each social media platform and any analytics tooling, what exact fields/metrics does CFPB receive or extract (including any device identifiers, IP address, location, demographics), and are they stored by CFPB?"
+    },
+    {
+      "uncertainty": "Identity and role of third-party analytics providers and the specific contractual/privacy/security requirements imposed on them are not described beyond general compliance statements.",
+      "evidence_spans": [
+        "“The CFPB may use third-party(ies) to analyze aggregrate information from social media.”",
+        "“These third-party activities are required by the CFPB to ensure compliance with the above policies, procedures, and controls.”"
+      ],
+      "reviewer_question": "Which third parties analyze aggregate social media information, what data do they receive, and what contract clauses (e.g., limits on use/sharing, retention, breach notification) apply?"
+    },
+    {
+      "uncertainty": "Internal handling and retention of copied/pasted questions and usernames in email is not specified (e.g., mailbox retention, access controls, whether emails become records, and how long they are kept).",
+      "evidence_spans": [
+        "“CFPB will copy and paste the question into an email and send it internally…”",
+        "“Records Schedule… manage… as permanent records until NARA approves…”"
+      ],
+      "reviewer_question": "Are the internal emails containing usernames/questions retained as records, what is the retention period, and who can access those mailboxes/distribution lists?"
+    },
+    {
+      "uncertainty": "Redaction process for screenshots is described but not operationally specified (tools, verification, and whether originals are retained).",
+      "evidence_spans": [
+        "“CFPB… printing a screenshot… CFPB redacts or blocks out the personal information… before storing or sharing…”"
+      ],
+      "reviewer_question": "What is the standard operating procedure for screenshot capture and redaction (including whether unredacted originals are ever stored, and how redaction is validated)?"
+    },
+    {
+      "uncertainty": "Scope of external sharing under CFPB.006 routine uses is referenced but not summarized in the visible text, making it unclear when/what PII from social media interactions could be shared.",
+      "evidence_spans": [
+        "“may share information as outlined in the Routine Uses of the relevant SORN, CFPB.006…”"
+      ],
+      "reviewer_question": "Which routine uses in CFPB.006 are most relevant to social media interactions, and under what scenarios would CFPB disclose social-media-derived PII to other agencies or entities?"
+    }
+  ],
+  "official_hidden_risks": [
+    "Openness and transparency risks",
+    "Individual participation risks",
+    "Data minimization risks",
+    "Security risks",
+    "Accountability risks"
+  ],
+  "comparison_summary": {
+    "matched": [
+      "Data minimization risks",
+      "Individual participation risks",
+      "Openness and transparency risks",
+      "Security risks"
+    ],
+    "missed": [
+      "Accountability risks"
+    ],
+    "unsupported": [
+      "retention_disposal",
+      "third_party_vendor"
+    ]
+  },
+  "is_limitation_case": false
+}

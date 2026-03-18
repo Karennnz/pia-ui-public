@@ -1,0 +1,133 @@
+{
+  "demo_name": "PIA Privacy Maps and Risk Comparisons",
+  "generated_at": "2026-03-11T16:25:01.557922+00:00",
+  "doc_count": 6,
+  "docs": [
+    {
+      "doc_id": "PIA-PILOT-001",
+      "title": "Social Media PIA",
+      "institution": "CFPB",
+      "system_name": "CFPB Use of Social Media",
+      "hero_role": "intro",
+      "system_type": "social-media-platform",
+      "use_for_privacy_map": true,
+      "use_for_hidden_risk": true,
+      "is_limitation_case": false,
+      "paths": {
+        "root": "data/demo_docs/PIA-PILOT-001",
+        "metadata": "data/demo_docs/PIA-PILOT-001/source_metadata.json",
+        "privacy_map": "data/demo_docs/PIA-PILOT-001/privacy_map.json",
+        "evidence": "data/demo_docs/PIA-PILOT-001/evidence_spans.json",
+        "visual_graph": "data/demo_docs/PIA-PILOT-001/visual_graph.json",
+        "summary": "data/demo_docs/PIA-PILOT-001/summary_card.json",
+        "raw_text": "data/demo_docs/PIA-PILOT-001/raw_text.txt",
+        "hidden_risk": "data/hidden_risk/PIA-PILOT-001.json"
+      }
+    },
+    {
+      "doc_id": "PIA-PILOT-005",
+      "title": "Consumer Response System PIA v2",
+      "institution": "CFPB",
+      "system_name": "Consumer Response System (CRS)",
+      "hero_role": "main",
+      "system_type": "consumer-response-system",
+      "use_for_privacy_map": true,
+      "use_for_hidden_risk": true,
+      "is_limitation_case": false,
+      "paths": {
+        "root": "data/demo_docs/PIA-PILOT-005",
+        "metadata": "data/demo_docs/PIA-PILOT-005/source_metadata.json",
+        "privacy_map": "data/demo_docs/PIA-PILOT-005/privacy_map.json",
+        "evidence": "data/demo_docs/PIA-PILOT-005/evidence_spans.json",
+        "visual_graph": "data/demo_docs/PIA-PILOT-005/visual_graph.json",
+        "summary": "data/demo_docs/PIA-PILOT-005/summary_card.json",
+        "raw_text": "data/demo_docs/PIA-PILOT-005/raw_text.txt",
+        "hidden_risk": "data/hidden_risk/PIA-PILOT-005.json"
+      }
+    },
+    {
+      "doc_id": "PIA-PILOT-003",
+      "title": "Qualtrics PIA",
+      "institution": "CFPB",
+      "system_name": "Qualtrics",
+      "hero_role": "limitation",
+      "system_type": "survey-platform",
+      "use_for_privacy_map": true,
+      "use_for_hidden_risk": true,
+      "is_limitation_case": true,
+      "paths": {
+        "root": "data/demo_docs/PIA-PILOT-003",
+        "metadata": "data/demo_docs/PIA-PILOT-003/source_metadata.json",
+        "privacy_map": "data/demo_docs/PIA-PILOT-003/privacy_map.json",
+        "evidence": "data/demo_docs/PIA-PILOT-003/evidence_spans.json",
+        "visual_graph": "data/demo_docs/PIA-PILOT-003/visual_graph.json",
+        "summary": "data/demo_docs/PIA-PILOT-003/summary_card.json",
+        "raw_text": "data/demo_docs/PIA-PILOT-003/raw_text.txt",
+        "hidden_risk": "data/hidden_risk/PIA-PILOT-003.json"
+      }
+    },
+    {
+      "doc_id": "PIA-PILOT-007",
+      "title": "Benefits Financial Management System (BFMS)",
+      "institution": "OPM",
+      "system_name": "Benefits Financial Management System (BFMS)",
+      "hero_role": "cross-template",
+      "system_type": "financial-management-system",
+      "use_for_privacy_map": true,
+      "use_for_hidden_risk": false,
+      "is_limitation_case": false,
+      "paths": {
+        "root": "data/demo_docs/PIA-PILOT-007",
+        "metadata": "data/demo_docs/PIA-PILOT-007/source_metadata.json",
+        "privacy_map": "data/demo_docs/PIA-PILOT-007/privacy_map.json",
+        "evidence": "data/demo_docs/PIA-PILOT-007/evidence_spans.json",
+        "visual_graph": "data/demo_docs/PIA-PILOT-007/visual_graph.json",
+        "summary": "data/demo_docs/PIA-PILOT-007/summary_card.json",
+        "raw_text": "data/demo_docs/PIA-PILOT-007/raw_text.txt",
+        "hidden_risk": null
+      }
+    },
+    {
+      "doc_id": "PIA-HEALTH-001",
+      "title": "Blue Button API on Fast Healthcare Interoperability Resources",
+      "institution": "CMS / HHS",
+      "system_name": "Blue Button API on Fast Healthcare Interoperability Resources",
+      "hero_role": "healthcare",
+      "system_type": "healthcare-api",
+      "use_for_privacy_map": true,
+      "use_for_hidden_risk": false,
+      "is_limitation_case": false,
+      "paths": {
+        "root": "data/demo_docs/PIA-HEALTH-001",
+        "metadata": "data/demo_docs/PIA-HEALTH-001/source_metadata.json",
+        "privacy_map": "data/demo_docs/PIA-HEALTH-001/privacy_map.json",
+        "evidence": "data/demo_docs/PIA-HEALTH-001/evidence_spans.json",
+        "visual_graph": "data/demo_docs/PIA-HEALTH-001/visual_graph.json",
+        "summary": "data/demo_docs/PIA-HEALTH-001/summary_card.json",
+        "raw_text": "data/demo_docs/PIA-HEALTH-001/raw_text.txt",
+        "hidden_risk": null
+      }
+    },
+    {
+      "doc_id": "PIA-HEALTH-002",
+      "title": "Third Party Websites and Applications Privacy Impact Assessment - Facebook Ads",
+      "institution": "CMS / HHS",
+      "system_name": "CMS Facebook Ads TPWA",
+      "hero_role": "healthcare-risk",
+      "system_type": "healthcare-tpwa-risk",
+      "use_for_privacy_map": true,
+      "use_for_hidden_risk": false,
+      "is_limitation_case": false,
+      "paths": {
+        "root": "data/demo_docs/PIA-HEALTH-002",
+        "metadata": "data/demo_docs/PIA-HEALTH-002/source_metadata.json",
+        "privacy_map": "data/demo_docs/PIA-HEALTH-002/privacy_map.json",
+        "evidence": "data/demo_docs/PIA-HEALTH-002/evidence_spans.json",
+        "visual_graph": "data/demo_docs/PIA-HEALTH-002/visual_graph.json",
+        "summary": "data/demo_docs/PIA-HEALTH-002/summary_card.json",
+        "raw_text": "data/demo_docs/PIA-HEALTH-002/raw_text.txt",
+        "hidden_risk": null
+      }
+    }
+  ]
+}

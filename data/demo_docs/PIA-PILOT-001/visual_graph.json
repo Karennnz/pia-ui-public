@@ -1,0 +1,121 @@
+{
+  "nodes": [
+    {
+      "id": "system",
+      "label": "CFPB Use of Social Media",
+      "type": "system"
+    },
+    {
+      "id": "subject_1",
+      "label": "members of the public",
+      "type": "subject"
+    },
+    {
+      "id": "subject_2",
+      "label": "consumers interacting with CFPB through social media",
+      "type": "subject"
+    },
+    {
+      "id": "data_1",
+      "label": "name",
+      "type": "data"
+    },
+    {
+      "id": "data_2",
+      "label": "username",
+      "type": "data"
+    },
+    {
+      "id": "data_3",
+      "label": "email address",
+      "type": "data"
+    },
+    {
+      "id": "data_4",
+      "label": "IP address",
+      "type": "data"
+    },
+    {
+      "id": "recipient_1",
+      "label": "CFPB staff",
+      "type": "recipient"
+    },
+    {
+      "id": "recipient_2",
+      "label": "the public via social media platforms",
+      "type": "recipient"
+    },
+    {
+      "id": "recipient_3",
+      "label": "third-party social media platforms",
+      "type": "recipient"
+    },
+    {
+      "id": "safeguard_1",
+      "label": "Provide pop-up notice when redirecting users to third-party websites with differ",
+      "type": "safeguard"
+    },
+    {
+      "id": "safeguard_2",
+      "label": "Provide guidance telling consumers not to send personal information through soci",
+      "type": "safeguard"
+    }
+  ],
+  "edges": [
+    {
+      "source": "subject_1",
+      "target": "system",
+      "label": "provides data to"
+    },
+    {
+      "source": "subject_2",
+      "target": "system",
+      "label": "provides data to"
+    },
+    {
+      "source": "system",
+      "target": "data_1",
+      "label": "processes"
+    },
+    {
+      "source": "system",
+      "target": "data_2",
+      "label": "processes"
+    },
+    {
+      "source": "system",
+      "target": "data_3",
+      "label": "processes"
+    },
+    {
+      "source": "system",
+      "target": "data_4",
+      "label": "processes"
+    },
+    {
+      "source": "system",
+      "target": "recipient_1",
+      "label": "shares with"
+    },
+    {
+      "source": "system",
+      "target": "recipient_2",
+      "label": "shares with"
+    },
+    {
+      "source": "system",
+      "target": "recipient_3",
+      "label": "shares with"
+    },
+    {
+      "source": "system",
+      "target": "safeguard_1",
+      "label": "controlled by"
+    },
+    {
+      "source": "system",
+      "target": "safeguard_2",
+      "label": "controlled by"
+    }
+  ]
+}

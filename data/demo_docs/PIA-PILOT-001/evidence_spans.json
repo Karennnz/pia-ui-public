@@ -1,0 +1,120 @@
+{
+  "system_purpose": [
+    {
+      "page": 1,
+      "quote": "What is the purpose? • Engage the public in CFPB’s mission and its work • Increase operational transparency"
+    }
+  ],
+  "data_subjects": [
+    {
+      "page": 2,
+      "quote": "The CFPB may collect or use a limited amount of Personally Identifiable Information (\"PII\") when using social media to further its ability to interact with the public."
+    }
+  ],
+  "data_categories": [
+    {
+      "page": 2,
+      "quote": "PII is any information that can be used to distinguish or trace an individual's identity such as name, username, email address, Internet Protocol (IP) address, geographic information, or demographic information."
+    },
+    {
+      "page": 6,
+      "quote": "When the Bureau receives a question, CFPB will copy and paste the question into an email ... This collection will include the username of the individual asking the CFPB for information ..."
+    }
+  ],
+  "sharing_present": [
+    {
+      "page": 5,
+      "quote": "Consumers may interact with the Bureau through social media, which would result in user names being shared with the Bureau and with the public."
+    },
+    {
+      "page": 6,
+      "quote": "The username and question copied from the social media site will not be shared outside the Bureau until the response is submitted through the social media tool."
+    }
+  ],
+  "sharing_recipients": [
+    {
+      "page": 5,
+      "quote": "Consumers may interact with the Bureau through social media, which would result in user names being shared with the Bureau and with the public."
+    }
+  ],
+  "retention_present": [
+    {
+      "page": 5,
+      "quote": "CFPB uses the federal-compatible Terms of Service agreements ... and complies with the laws and regulations on security, privacy, accessibility, records retention, and ethical use when using the tools."
+    },
+    {
+      "page": 10,
+      "quote": "The CFPB will manage computer and paper records as permanent records until NARA approves the CFPB's records disposition schedule ..."
+    }
+  ],
+  "privacy_risks": [
+    {
+      "page": 3,
+      "quote": "The primary privacy risks associated with the Bureau's use of social media are risks related to: • Openness and Transparency ..."
+    },
+    {
+      "page": 3,
+      "quote": "The primary privacy risks associated with the Bureau's use of social media are risks related to: ... • Individual Participation ..."
+    },
+    {
+      "page": 3,
+      "quote": "The primary privacy risks associated with the Bureau's use of social media are risks related to: ... • Data Minimization ..."
+    },
+    {
+      "page": 3,
+      "quote": "The primary privacy risks associated with the Bureau's use of social media are risks related to: ... • Security ..."
+    },
+    {
+      "page": 3,
+      "quote": "The primary privacy risks associated with the Bureau's use of social media are risks related to: ... • Accountability."
+    }
+  ],
+  "mitigations": [
+    {
+      "page": 3,
+      "quote": "The Bureau provides a 'pop-up' alert that notifies consumers that they are being re-directed to a third-party website ..."
+    },
+    {
+      "page": 5,
+      "quote": "Where possible the Bureau has provided guidance to consumers indicating that personal information should not be sent to the Bureau through social media, but should instead be transmitted through one of our secure communication channels."
+    },
+    {
+      "page": 6,
+      "quote": "CFPB redacts or blocks out the personal information from view before storing or sharing the information."
+    }
+  ],
+  "legal_authority": [
+    {
+      "page": 2,
+      "quote": "The Bureau's use of social media is authorized by 12 U.S.C. §§ 5491, 5492 and 5511."
+    },
+    {
+      "page": 2,
+      "quote": "... this information would be covered by the Social Networks and Citizen Engagement System (CFPB.006) System of Records Notice."
+    }
+  ],
+  "qa_items": [
+    {
+      "page": 3,
+      "quote": "The primary privacy risks associated with the Bureau's use of social media are risks related to: • Openness and Transparency, • Individual Participation, • Data Minimization, • Security, and • Accountability."
+    },
+    {
+      "page": 5,
+      "quote": "... personal information should not be sent to the Bureau through social media, but should instead be transmitted through one of our secure communication channels."
+    },
+    {
+      "page": 2,
+      "quote": "... covered by the Social Networks and Citizen Engagement System (CFPB.006) System of Records Notice."
+    }
+  ],
+  "scenario_items": [
+    {
+      "page": 6,
+      "quote": "When the Bureau receives a question, CFPB will copy and paste the question into an email and send it internally only to the appropriate CFPB point of contact to address."
+    },
+    {
+      "page": 5,
+      "quote": "... personal information should not be sent to the Bureau through social media, but should instead be transmitted through one of our secure communication channels."
+    }
+  ]
+}
